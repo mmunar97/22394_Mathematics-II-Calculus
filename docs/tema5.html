@@ -196,6 +196,8 @@ window.Quarto = {
   <li><a href="#exercici-6" id="toc-exercici-6" class="nav-link" data-scroll-target="#exercici-6">Exercici 6</a></li>
   <li><a href="#exercici-7" id="toc-exercici-7" class="nav-link" data-scroll-target="#exercici-7">Exercici 7</a></li>
   <li><a href="#exercici-8" id="toc-exercici-8" class="nav-link" data-scroll-target="#exercici-8">Exercici 8</a></li>
+  <li><a href="#exercici-9" id="toc-exercici-9" class="nav-link" data-scroll-target="#exercici-9">Exercici 9</a></li>
+  <li><a href="#exercici-10" id="toc-exercici-10" class="nav-link" data-scroll-target="#exercici-10">Exercici 10</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -1485,6 +1487,227 @@ xu'=\frac{u(1+u^2)}{1-u^2}.
 \]</span> Desfent el canvi i reordenant resulta <span class="math display">\[
 y=K(x^2+y^2).
 \]</span> Aquesta expressió incorpora també la solució <span class="math inline">\(y=0\)</span> quan <span class="math inline">\(K=0\)</span>, que s’havia exclòs en dividir per <span class="math inline">\(u\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-9" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-9">Exercici 9</h3>
+<p>Resoleu les equacions diferencials següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[
+y'-\frac{y}{x}=xy^2
+\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-49" class="callout-49-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>És una equació de Bernoulli amb <span class="math inline">\(P(x)=-1/x\)</span>, <span class="math inline">\(Q(x)=x\)</span> i <span class="math inline">\(\alpha=2\)</span>. Per a <span class="math inline">\(x\neq 0\)</span> i <span class="math inline">\(y\neq 0\)</span>, feim el canvi <span class="math inline">\(u=y^{1-2}=y^{-1}\)</span>, de manera que <span class="math inline">\(u'=-y^{-2}y'\)</span>. Multiplicant l’equació per <span class="math inline">\(-y^{-2}\)</span>, obtenim</p>
+<p><span class="math display">\[
+-y^{-2}y'+\frac{1}{x}y^{-1}=-x
+\quad\Longrightarrow\quad
+u'+\frac{1}{x}u=-x.
+\]</span></p>
+<p>Ara tenim una equació lineal de primer ordre. En un interval que no contengui <span class="math inline">\(0\)</span>, el factor integrant dels apunts és</p>
+<p><span class="math display">\[
+I_0(x)=e^{\int\frac{1}{x}\,dx}=|x|.
+\]</span></p>
+<p>Com que <span class="math inline">\(x\)</span> té signe constant en aquest interval, també podem prendre <span class="math inline">\(I(x)=x\)</span>. Multiplicant per aquest factor, resulta</p>
+<p><span class="math display">\[
+(xu)'=-x^2.
+\]</span></p>
+<p>Integrant i desfent el canvi,</p>
+<p><span class="math display">\[
+xu=-\frac{x^3}{3}+C
+\quad\Longrightarrow\quad
+u=-\frac{x^2}{3}+\frac{C}{x}
+\quad\Longrightarrow\quad
+y(x)=\frac{x}{C-\frac{x^3}{3}}.
+\]</span></p>
+<p>Com que hem dividit per una potència de <span class="math inline">\(y\)</span>, hem de comprovar si <span class="math inline">\(y=0\)</span> també és solució de l’equació inicial. Efectivament, si <span class="math inline">\(y=0\)</span> tenim <span class="math inline">\(y'=0\)</span> i els dos membres són nuls. Per tant, <span class="math inline">\(y=0\)</span> és una altra solució.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[
+y'+\frac{y}{x}=y^2
+\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-50" class="callout-50-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Tornam a tenir una equació de Bernoulli amb <span class="math inline">\(\alpha=2\)</span>, ara amb <span class="math inline">\(P(x)=1/x\)</span> i <span class="math inline">\(Q(x)=1\)</span>. Per a <span class="math inline">\(x\neq0\)</span> i <span class="math inline">\(y\neq0\)</span>, consideram <span class="math inline">\(u=y^{-1}\)</span>, amb <span class="math inline">\(u'=-y^{-2}y'\)</span>. En multiplicar per <span class="math inline">\(-y^{-2}\)</span> queda</p>
+<p><span class="math display">\[
+u'-\frac{1}{x}u=-1.
+\]</span></p>
+<p>És una equació lineal de primer ordre. El factor integrant dels apunts és</p>
+<p><span class="math display">\[
+I_0(x)=e^{\int-\frac{1}{x}\,dx}=\frac{1}{|x|}.
+\]</span></p>
+<p>En cada interval on <span class="math inline">\(x\)</span> no s’anul·li, podem prendre <span class="math inline">\(I(x)=1/x\)</span>, que només difereix de <span class="math inline">\(I_0\)</span> en un factor constant. Multiplicant per aquest factor i integrant, obtenim</p>
+<p><span class="math display">\[
+\left(\frac{u}{x}\right)'=-\frac{1}{x}
+\quad\Longrightarrow\quad
+\frac{u}{x}=-\ln|x|+C.
+\]</span></p>
+<p>Per tant,</p>
+<p><span class="math display">\[
+u=x(C-\ln|x|)
+\quad\Longrightarrow\quad
+y(x)=\frac{1}{x(C-\ln|x|)}.
+\]</span></p>
+<p>La solució <span class="math inline">\(y=0\)</span>, exclosa en efectuar el canvi, també satisfà l’equació diferencial inicial.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[
+xy'+y=xy^3
+\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-51" class="callout-51-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(x\neq0\)</span>, dividim l’equació per <span class="math inline">\(x\)</span> i obtenim</p>
+<p><span class="math display">\[
+y'+\frac{1}{x}y=y^3.
+\]</span></p>
+<p>És una equació de Bernoulli amb <span class="math inline">\(P(x)=1/x\)</span>, <span class="math inline">\(Q(x)=1\)</span> i <span class="math inline">\(\alpha=3\)</span>. Per a <span class="math inline">\(y\neq0\)</span>, feim el canvi <span class="math inline">\(u=y^{1-3}=y^{-2}\)</span>, d’on <span class="math inline">\(u'=-2y^{-3}y'\)</span>. Multiplicant per <span class="math inline">\(-2y^{-3}\)</span>, resulta</p>
+<p><span class="math display">\[
+u'-\frac{2}{x}u=-2.
+\]</span></p>
+<p>Un factor integrant per a aquesta equació lineal és</p>
+<p><span class="math display">\[
+I(x)=e^{\int-\frac{2}{x}\,dx}=x^{-2}.
+\]</span></p>
+<p>Multiplicant i integrant,</p>
+<p><span class="math display">\[
+\left(\frac{u}{x^2}\right)'=-\frac{2}{x^2}
+\quad\Longrightarrow\quad
+\frac{u}{x^2}=\frac{2}{x}+C.
+\]</span></p>
+<p>Desfent el canvi obtenim</p>
+<p><span class="math display">\[
+y^{-2}=2x+Cx^2
+\quad\Longrightarrow\quad
+y(x)=\pm\frac{1}{\sqrt{2x+Cx^2}},
+\]</span></p>
+<p>als intervals en què <span class="math inline">\(2x+Cx^2&gt;0\)</span>. Finalment, <span class="math inline">\(y=0\)</span> també satisfà l’equació inicial, de manera que no s’ha de descartar.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[
+y'+\frac{2y}{x}=-x^2y^2\cos x
+\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-52" class="callout-52-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>És una equació de Bernoulli amb <span class="math inline">\(P(x)=2/x\)</span>, <span class="math inline">\(Q(x)=-x^2\cos x\)</span> i <span class="math inline">\(\alpha=2\)</span>. Per a <span class="math inline">\(x\neq0\)</span> i <span class="math inline">\(y\neq0\)</span>, feim el canvi <span class="math inline">\(u=y^{-1}\)</span>, amb <span class="math inline">\(u'=-y^{-2}y'\)</span>. Multiplicant l’equació per <span class="math inline">\(-y^{-2}\)</span>, obtenim</p>
+<p><span class="math display">\[
+u'-\frac{2}{x}u=x^2\cos x.
+\]</span></p>
+<p>Aquesta equació és lineal i admet el factor integrant</p>
+<p><span class="math display">\[
+I(x)=e^{\int-\frac{2}{x}\,dx}=x^{-2}.
+\]</span></p>
+<p>Multiplicant per <span class="math inline">\(x^{-2}\)</span>, reconeixem una derivada d’un producte:</p>
+<p><span class="math display">\[
+\left(\frac{u}{x^2}\right)'=\cos x.
+\]</span></p>
+<p>Integrant i desfent el canvi,</p>
+<p><span class="math display">\[
+\frac{u}{x^2}=\sin x+C
+\quad\Longrightarrow\quad
+u=x^2(\sin x+C)
+\quad\Longrightarrow\quad
+y(x)=\frac{1}{x^2(\sin x+C)}.
+\]</span></p>
+<p>També s’ha de considerar la solució <span class="math inline">\(y=0\)</span>, que verifica l’equació inicial i que no queda inclosa en la família anterior.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-10" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-10">Exercici 10</h3>
+<p>Sigui <span class="math inline">\(F(x, y, y^{(1)}, \dots, y^{(n-1)}, y^{(n)})=0\)</span> l’equació que defineix una equació diferencial d’un cert ordre <span class="math inline">\(n\)</span>, a coeficients constants, lineal i homogènia, de manera que el seu polinomi característic ve donat per <span class="math display">\[p(\lambda) = (\lambda^2-2\sqrt{3}\lambda+7)^2\cdot (\lambda-3)^2\cdot (\lambda-a).\]</span></p>
+<ul>
+<li>Quin és l’ordre de l’equació diferencial?</li>
+<li>Donau les solucions de l’equació diferencial segons el paràmetre <span class="math inline">\(a\)</span>.</li>
+</ul>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-53" class="callout-53-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Començam amb l’ordre de l’equació diferencial. Observem que el grau del polinomi característic coincideix amb l’ordre de l’equació diferencial a coeficients constants, lineal i homogènia associada. El polinomi característic ja ve factoritzat, de manera que el grau final és la suma de graus de cada factor. El factor <span class="math inline">\((\lambda^2-2\sqrt{3}\lambda+7)^2\)</span> és de grau <span class="math inline">\(4\)</span>; el factor <span class="math inline">\((\lambda-3)^2\)</span> és de grau <span class="math inline">\(2\)</span>; i finalment el factor <span class="math inline">\((\lambda-a)\)</span> és de grau 1. Per tant, el grau del polinomi és <span class="math inline">\(7\)</span>, i aquest és l’ordre de l’EDO.</p>
+<p>Les solucions d’una equació diferencial a coeficients constants, lineal i homogènia, depenen de si les arrels del polinomi característic són reals o complexes, simples o múltiples. Com que el polinomi ja es troba factoritzat, calculem les arrels (i la multiplicitat) de cada factor:</p>
+<ul>
+<li>Del factor <span class="math inline">\((\lambda^2-2\sqrt{3}\lambda+7)^2\)</span>, les arrels complexes conjugades <span class="math inline">\(\lambda=\sqrt{3}\pm 2i\)</span>, amb multiplicitat <span class="math inline">\(2\)</span> cadascuna.</li>
+<li>Del factor <span class="math inline">\((\lambda-3)^2\)</span>, l’arrel real <span class="math inline">\(\lambda=3\)</span>, amb multiplicitat <span class="math inline">\(2\)</span>.</li>
+<li>Del factor <span class="math inline">\((\lambda-a)\)</span>, l’arrel real <span class="math inline">\(\lambda=a\)</span>, inicialment amb multiplicitat <span class="math inline">\(1\)</span>.</li>
+</ul>
+<p>Ara bé, la multiplicitat d’aquesta darrera arrel dependrà de si coincideix amb alguna de les anteriors. Com que <span class="math inline">\(a\in\mathbb{R}\)</span>, no pot coincidir amb les dues arrels complexes, però sí amb l’arrel real <span class="math inline">\(\lambda=3\)</span>.</p>
+<p>Per tant, hem de distingir dos casos:</p>
+<ul>
+<li>Si <span class="math inline">\(a\neq 3\)</span>, les arrels reals <span class="math inline">\(3\)</span> i <span class="math inline">\(a\)</span> són diferents i mantenen les seves multiplicitats, <span class="math inline">\(2\)</span> i <span class="math inline">\(1\)</span>, respectivament. Per tant:
+<ul>
+<li>Les arrels complexes són <span class="math inline">\(\alpha\pm\beta i\)</span>, amb <span class="math inline">\(\alpha=\sqrt{3}\)</span> i <span class="math inline">\(\beta=2\)</span>, i aporten <span class="math inline">\(4\)</span> solucions, que són: <span class="math display">\[\begin{align*}
+y_1(x) &amp;= x^0\mathrm{e}^{\alpha x}\cos(\beta x) = \mathrm{e}^{\sqrt{3} x}\cos(2x), \\
+y_2(x) &amp;= x^0\mathrm{e}^{\alpha x}\sin(\beta x) = \mathrm{e}^{\sqrt{3} x}\sin(2x), \\
+y_3(x) &amp;= x^1\mathrm{e}^{\alpha x}\cos(\beta x) = x\mathrm{e}^{\sqrt{3} x}\cos(2x), \\
+y_4(x) &amp;= x^1\mathrm{e}^{\alpha x}\sin(\beta x) = x\mathrm{e}^{\sqrt{3} x}\sin(2x).
+\end{align*}\]</span></li>
+<li>L’arrel real <span class="math inline">\(\lambda=3\)</span> aporta <span class="math inline">\(2\)</span> solucions, que són <span class="math display">\[y_5(x) = \mathrm{e}^{3x}, \quad y_6(x) = x\mathrm{e}^{3x}.\]</span></li>
+<li>L’arrel real <span class="math inline">\(\lambda=a\)</span> aporta <span class="math inline">\(1\)</span> solució, que és <span class="math display">\[y_7(x)=\mathrm{e}^{ax}.\]</span></li>
+</ul></li>
+<li>Si <span class="math inline">\(a=3\)</span>, els factors <span class="math inline">\((\lambda-3)^2\)</span> i <span class="math inline">\((\lambda-a)\)</span> es combinen en <span class="math inline">\((\lambda-3)^3\)</span>, de manera que l’arrel <span class="math inline">\(\lambda=3\)</span> passa a tenir multiplicitat <span class="math inline">\(3\)</span>. Per tant:
+<ul>
+<li>De les arrels complexes, tenim les mateixes quatre solucions que al cas anterior.</li>
+<li>De les arrels reals, ara tenim <span class="math inline">\(\lambda=3\)</span> amb multiplicitat <span class="math inline">\(3\)</span>, i les solucions <span class="math inline">\(y_5\)</span>, <span class="math inline">\(y_6\)</span> i <span class="math inline">\(y_7\)</span> passen a ser: <span class="math display">\[y_5(x) = \mathrm{e}^{3x}, \quad y_6(x) = x\mathrm{e}^{3x}, \quad y_7(x) = x^2\mathrm{e}^{3x}.\]</span></li>
+</ul></li>
+</ul>
+<p>En qualsevol cas, tenim set solucions en total, i pel principi de superposició, la solució final de l’EDO és <span class="math display">\[y(x)=c_1y_1(x)+c_2y_2(x)+c_3y_3(x)+c_4y_4(x)+c_5y_5(x)+c_6y_6(x)+c_7y_7(x),\]</span> on les funcions <span class="math inline">\(y_5\)</span>, <span class="math inline">\(y_6\)</span> i <span class="math inline">\(y_7\)</span> depenen del cas considerat.</p>
 </div>
 </div>
 </div>

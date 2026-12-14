@@ -800,3 +800,211 @@ $$ Desfent el canvi i reordenant resulta $$
 y=K(x^2+y^2).
 $$ Aquesta expressió incorpora també la solució $y=0$ quan $K=0$, que s'havia exclòs en dividir per $u$.
 :::
+
+### Exercici 9
+
+Resoleu les equacions diferencials següents:
+
+**a)**
+
+$$
+y'-\frac{y}{x}=xy^2
+$$
+
+::: {.callout-note collapse="true" title="Solució"}
+És una equació de Bernoulli amb $P(x)=-1/x$, $Q(x)=x$ i $\alpha=2$. Per a $x\neq 0$ i $y\neq 0$, feim el canvi $u=y^{1-2}=y^{-1}$, de manera que $u'=-y^{-2}y'$. Multiplicant l'equació per $-y^{-2}$, obtenim
+
+$$
+-y^{-2}y'+\frac{1}{x}y^{-1}=-x
+\quad\Longrightarrow\quad
+u'+\frac{1}{x}u=-x.
+$$
+
+Ara tenim una equació lineal de primer ordre. En un interval que no contengui $0$, el factor integrant dels apunts és
+
+$$
+I_0(x)=e^{\int\frac{1}{x}\,dx}=|x|.
+$$
+
+Com que $x$ té signe constant en aquest interval, també podem prendre $I(x)=x$. Multiplicant per aquest factor, resulta
+
+$$
+(xu)'=-x^2.
+$$
+
+Integrant i desfent el canvi,
+
+$$
+xu=-\frac{x^3}{3}+C
+\quad\Longrightarrow\quad
+u=-\frac{x^2}{3}+\frac{C}{x}
+\quad\Longrightarrow\quad
+y(x)=\frac{x}{C-\frac{x^3}{3}}.
+$$
+
+Com que hem dividit per una potència de $y$, hem de comprovar si $y=0$ també és solució de l'equació inicial. Efectivament, si $y=0$ tenim $y'=0$ i els dos membres són nuls. Per tant, $y=0$ és una altra solució.
+:::
+
+**b)**
+
+$$
+y'+\frac{y}{x}=y^2
+$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Tornam a tenir una equació de Bernoulli amb $\alpha=2$, ara amb $P(x)=1/x$ i $Q(x)=1$. Per a $x\neq0$ i $y\neq0$, consideram $u=y^{-1}$, amb $u'=-y^{-2}y'$. En multiplicar per $-y^{-2}$ queda
+
+$$
+u'-\frac{1}{x}u=-1.
+$$
+
+És una equació lineal de primer ordre. El factor integrant dels apunts és
+
+$$
+I_0(x)=e^{\int-\frac{1}{x}\,dx}=\frac{1}{|x|}.
+$$
+
+En cada interval on $x$ no s'anul·li, podem prendre $I(x)=1/x$, que només difereix de $I_0$ en un factor constant. Multiplicant per aquest factor i integrant, obtenim
+
+$$
+\left(\frac{u}{x}\right)'=-\frac{1}{x}
+\quad\Longrightarrow\quad
+\frac{u}{x}=-\ln|x|+C.
+$$
+
+Per tant,
+
+$$
+u=x(C-\ln|x|)
+\quad\Longrightarrow\quad
+y(x)=\frac{1}{x(C-\ln|x|)}.
+$$
+
+La solució $y=0$, exclosa en efectuar el canvi, també satisfà l'equació diferencial inicial.
+:::
+
+**c)**
+
+$$
+xy'+y=xy^3
+$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $x\neq0$, dividim l'equació per $x$ i obtenim
+
+$$
+y'+\frac{1}{x}y=y^3.
+$$
+
+És una equació de Bernoulli amb $P(x)=1/x$, $Q(x)=1$ i $\alpha=3$. Per a $y\neq0$, feim el canvi $u=y^{1-3}=y^{-2}$, d'on $u'=-2y^{-3}y'$. Multiplicant per $-2y^{-3}$, resulta
+
+$$
+u'-\frac{2}{x}u=-2.
+$$
+
+Un factor integrant per a aquesta equació lineal és
+
+$$
+I(x)=e^{\int-\frac{2}{x}\,dx}=x^{-2}.
+$$
+
+Multiplicant i integrant,
+
+$$
+\left(\frac{u}{x^2}\right)'=-\frac{2}{x^2}
+\quad\Longrightarrow\quad
+\frac{u}{x^2}=\frac{2}{x}+C.
+$$
+
+Desfent el canvi obtenim
+
+$$
+y^{-2}=2x+Cx^2
+\quad\Longrightarrow\quad
+y(x)=\pm\frac{1}{\sqrt{2x+Cx^2}},
+$$
+
+als intervals en què $2x+Cx^2>0$. Finalment, $y=0$ també satisfà l'equació inicial, de manera que no s'ha de descartar.
+:::
+
+**d)**
+
+$$
+y'+\frac{2y}{x}=-x^2y^2\cos x
+$$
+
+::: {.callout-note collapse="true" title="Solució"}
+És una equació de Bernoulli amb $P(x)=2/x$, $Q(x)=-x^2\cos x$ i $\alpha=2$. Per a $x\neq0$ i $y\neq0$, feim el canvi $u=y^{-1}$, amb $u'=-y^{-2}y'$. Multiplicant l'equació per $-y^{-2}$, obtenim
+
+$$
+u'-\frac{2}{x}u=x^2\cos x.
+$$
+
+Aquesta equació és lineal i admet el factor integrant
+
+$$
+I(x)=e^{\int-\frac{2}{x}\,dx}=x^{-2}.
+$$
+
+Multiplicant per $x^{-2}$, reconeixem una derivada d'un producte:
+
+$$
+\left(\frac{u}{x^2}\right)'=\cos x.
+$$
+
+Integrant i desfent el canvi,
+
+$$
+\frac{u}{x^2}=\sin x+C
+\quad\Longrightarrow\quad
+u=x^2(\sin x+C)
+\quad\Longrightarrow\quad
+y(x)=\frac{1}{x^2(\sin x+C)}.
+$$
+
+També s'ha de considerar la solució $y=0$, que verifica l'equació inicial i que no queda inclosa en la família anterior.
+:::
+
+
+### Exercici 10
+
+Sigui $F(x, y, y^{(1)}, \dots, y^{(n-1)}, y^{(n)})=0$ l'equació que defineix una equació diferencial d'un cert ordre $n$, a coeficients constants, lineal i homogènia, de manera que el seu polinomi característic ve donat per
+	$$p(\lambda) = (\lambda^2-2\sqrt{3}\lambda+7)^2\cdot (\lambda-3)^2\cdot (\lambda-a).$$
+	
+- Quin és l'ordre de l'equació diferencial?
+- Donau les solucions de l'equació diferencial segons el paràmetre $a$.
+
+::: {.callout-note collapse="true" title="Solució"}
+Començam amb l'ordre de l'equació diferencial. Observem que el grau del polinomi característic coincideix amb l'ordre de l'equació diferencial a coeficients constants, lineal i homogènia associada. El polinomi característic ja ve factoritzat, de manera que el grau final és la suma de graus de cada factor. El factor $(\lambda^2-2\sqrt{3}\lambda+7)^2$ és de grau $4$; el factor $(\lambda-3)^2$ és de grau $2$; i finalment el factor $(\lambda-a)$ és de grau 1. Per tant, el grau del polinomi és $7$, i aquest és l'ordre de l'EDO.
+
+Les solucions d'una equació diferencial a coeficients constants, lineal i homogènia, depenen de si les arrels del polinomi característic són reals o complexes, simples o múltiples. Com que el polinomi ja es troba factoritzat, calculem les arrels (i la multiplicitat) de cada factor:
+
+- Del factor $(\lambda^2-2\sqrt{3}\lambda+7)^2$, les arrels complexes conjugades $\lambda=\sqrt{3}\pm 2i$, amb multiplicitat $2$ cadascuna.
+- Del factor $(\lambda-3)^2$, l'arrel real $\lambda=3$, amb multiplicitat $2$.
+- Del factor $(\lambda-a)$, l'arrel real $\lambda=a$, inicialment amb multiplicitat $1$.
+
+Ara bé, la multiplicitat d'aquesta darrera arrel dependrà de si coincideix amb alguna de les anteriors. Com que $a\in\mathbb{R}$, no pot coincidir amb les dues arrels complexes, però sí amb l'arrel real $\lambda=3$.
+
+Per tant, hem de distingir dos casos:
+
+- Si $a\neq 3$, les arrels reals $3$ i $a$ són diferents i mantenen les seves multiplicitats, $2$ i $1$, respectivament. Per tant:
+  - Les arrels complexes són $\alpha\pm\beta i$, amb $\alpha=\sqrt{3}$ i $\beta=2$, i aporten $4$ solucions, que són:
+  \begin{align*}
+    y_1(x) &= x^0\mathrm{e}^{\alpha x}\cos(\beta x) = \mathrm{e}^{\sqrt{3} x}\cos(2x), \\
+    y_2(x) &= x^0\mathrm{e}^{\alpha x}\sin(\beta x) = \mathrm{e}^{\sqrt{3} x}\sin(2x), \\
+    y_3(x) &= x^1\mathrm{e}^{\alpha x}\cos(\beta x) = x\mathrm{e}^{\sqrt{3} x}\cos(2x), \\
+    y_4(x) &= x^1\mathrm{e}^{\alpha x}\sin(\beta x) = x\mathrm{e}^{\sqrt{3} x}\sin(2x).
+  \end{align*}
+  - L'arrel real $\lambda=3$ aporta $2$ solucions, que són
+  $$y_5(x) = \mathrm{e}^{3x}, \quad y_6(x) = x\mathrm{e}^{3x}.$$
+  - L'arrel real $\lambda=a$ aporta $1$ solució, que és
+  $$y_7(x)=\mathrm{e}^{ax}.$$
+- Si $a=3$, els factors $(\lambda-3)^2$ i $(\lambda-a)$ es combinen en $(\lambda-3)^3$, de manera que l'arrel $\lambda=3$ passa a tenir multiplicitat $3$. Per tant:
+  - De les arrels complexes, tenim les mateixes quatre solucions que al cas anterior.
+  - De les arrels reals, ara tenim $\lambda=3$ amb multiplicitat $3$, i les solucions $y_5$, $y_6$ i $y_7$ passen a ser:
+  $$y_5(x) = \mathrm{e}^{3x}, \quad y_6(x) = x\mathrm{e}^{3x}, \quad y_7(x) = x^2\mathrm{e}^{3x}.$$
+
+En qualsevol cas, tenim set solucions en total, i pel principi de superposició, la solució final de l'EDO és
+$$y(x)=c_1y_1(x)+c_2y_2(x)+c_3y_3(x)+c_4y_4(x)+c_5y_5(x)+c_6y_6(x)+c_7y_7(x),$$
+on les funcions $y_5$, $y_6$ i $y_7$ depenen del cas considerat.
+:::

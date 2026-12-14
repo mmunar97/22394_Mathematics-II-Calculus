@@ -43,7 +43,7 @@ $$f(x)=\sin\left(\sqrt{\frac{1+x}{1-x}}\right)$$
 El sinus està definit en tot $\mathbb R$, de manera que només cal que existeixi l'arrel: $\frac{1+x}{1-x}\geq0$, amb $x\ne1$. El numerador s'anul·la en $x=-1$ i el denominador en $x=1$:
 
 |        $x$        | $(-\infty,-1)$ | $-1$ | $(-1,1)$ |    $1$     | $(1,+\infty)$ |
-|:-----------------:|:--------------:|:----:|:--------:|:----------:|:-------------:|
+|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 |       $1+x$       |      $-$       | $0$  |   $+$    |    $+$     |      $+$      |
 |       $1-x$       |      $+$       | $+$  |   $+$    |    $0$     |      $-$      |
 | $\frac{1+x}{1-x}$ |      $-$       | $0$  |   $+$    | $\nexists$ |      $-$      |
@@ -1014,7 +1014,7 @@ $$f(x)=\ln\left(x^2+\frac1x\right)$$
 **Domini.** El logaritme exigeix $x^2+\frac1x=\frac{x^3+1}{x}>0$. El numerador s'anul·la en $x=-1$ (ja que $x^3+1=(x+1)(x^2-x+1)$ i el segon factor no té arrels reals) i el denominador en $x=0$:
 
 |        $x$        | $(-\infty,-1)$ | $-1$ | $(-1,0)$ |    $0$     | $(0,+\infty)$ |
-|:-----------------:|:--------------:|:----:|:--------:|:----------:|:-------------:|
+|:----------:|:----------:|:----------:|:----------:|:----------:|:----------:|
 |      $x^3+1$      |      $-$       | $0$  |   $+$    |    $+$     |      $+$      |
 |        $x$        |      $-$       | $-$  |   $-$    |    $0$     |      $+$      |
 | $\frac{x^3+1}{x}$ |      $+$       | $0$  |   $-$    | $\nexists$ |      $+$      |
