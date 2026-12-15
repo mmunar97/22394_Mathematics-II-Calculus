@@ -1,0 +1,910 @@
+---
+title: "Tema 1. Successions de nombres reals"
+format:
+  html:
+    toc: true
+    toc-depth: 3
+    toc-title: "Contingut"
+---
+
+## Llista 1. Successions de nombres reals
+
+### Exercici 1
+
+Resoleu les inequacions següents:
+
+**a)**
+
+$$|5x-3|\geq 4$$
+
+::: {.callout-note collapse="true" title="Solució"}
+L'expressió $|5x-3|\geq4$ equival a $5x-3\leq-4$ o bé $5x-3\geq4$. Per tant, $$x\leq-\frac15\quad\text{o}\quad x\geq\frac75,$$ i el conjunt solució és $(-\infty,-\frac15]\cup[\frac75,+\infty)$.
+:::
+
+**b)**
+
+$$\frac{x^2+3x}{2x+6}\leq1$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El denominador s'anul·la en $x=-3$, que hem d'excloure. Per a $x\neq-3$ podem simplificar: $$\frac{x^2+3x}{2x+6}=\frac{x(x+3)}{2(x+3)}=\frac{x}{2}.$$ Així, $x/2\leq1$ equival a $x\leq2$. La solució és $(-\infty,-3)\cup(-3,2]$.
+:::
+
+**c)**
+
+$$\left|\frac{2-3x}{1+2x}\right|\leq4$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Hem d'excloure $x=-\frac12$. Com que ambdós membres són no negatius, podem elevar al quadrat: $$\begin{aligned}(2-3x)^2&\leq16(1+2x)^2,\\
+(2-3x-4-8x)(2-3x+4+8x)&\leq0,\\
+(11x+2)(5x+6)&\geq0.
+\end{aligned}$$ El producte és no negatiu fora de l'interval comprès entre les arrels. Obtenim $$(-\infty,-\tfrac65]\cup[-\tfrac2{11},+\infty).$$ El punt exclòs $-1/2$ no pertany a aquest conjunt.
+:::
+
+**d)**
+
+$$|2x^2-3x-3|>x^2-x+12$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El membre dret és sempre positiu, ja que $x^2-x+12=(x-\tfrac12)^2+\tfrac{47}{4}>0$. La desigualtat equival a considerar $$2x^2-3x-3>x^2-x+12\quad\text{o}\quad 2x^2-3x-3<-(x^2-x+12).$$ La primera dona $(x-5)(x+3)>0$, és a dir, $x<-3$ o $x>5$. La segona dona $3x^2-4x+9<0$, impossible perquè el discriminant és negatiu i el coeficient principal és positiu. Així, $$(-\infty,-3)\cup(5,+\infty).$$
+:::
+
+### Exercici 2
+
+Resoleu les inequacions següents i determinau si els conjunts solució estan fitats. Calculau-ne, quan existeixin, el suprem, l’ínfim, el màxim i el mínim.
+
+**a)**
+
+$$x^3+2x^2-5x-6\leq0$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Factoritzam el polinomi: $$x^3+2x^2-5x-6=(x+3)(x+1)(x-2).$$ L'estudi dels signes dona $A=(-\infty,-3]\cup[-1,2]$. No està fitat inferiorment; està fitat superiorment, amb $\sup A=\max A=2$. No té ínfim real ni mínim.
+:::
+
+**b)**
+
+$$\frac1{x-1}+\frac2{2-x}>0$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Posant denominador comú, $$\frac1{x-1}+\frac2{2-x}=\frac{x}{(x-1)(2-x)}.$$ Estudiam el signe de la fracció en els intervals $(-\infty, 0)$, $(0,1)$, $(1,2)$ i $(2,+\infty)$, i ens dona $A=(-\infty,0)\cup(1,2)$. No està fitat inferiorment i $\sup A=2$, però no té màxim. Tampoc té ínfim real ni mínim.
+:::
+
+**c)**
+
+$$|2x+4|\leq6$$
+
+::: {.callout-note collapse="true" title="Solució"}
+De $-6\leq2x+4\leq6$ obtenim $-5\leq x\leq1$. El conjunt $A=[-5,1]$ està fitat: $\inf A=\min A=-5$ i $\sup A=\max A=1$.
+:::
+
+**d)**
+
+$$2|x-7|+x\geq5$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Si $x<7$, l'expressió és $14-x\geq7>5$. Si $x\geq7$, és $3x-14\geq7>5$. Per tant, $A=\mathbb R$. No està fitat ni superiorment ni inferiorment; no té suprem, ínfim, màxim ni mínim reals.
+:::
+
+**e)**
+
+$$\frac{|x-1|}{|x+1|}<2$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Excloem $x=-1$. Podem elevar al quadrat: $$ (x-1)^2<4(x+1)^2\ \Longleftrightarrow\ 3(x+3)(x+\tfrac13)>0.$$ Així, $A=(-\infty,-3)\cup(-\tfrac13,+\infty)$. No està fitat ni superiorment ni inferiorment i no té cap dels quatre extrems reals demanats.
+:::
+
+**f)**
+
+$$|x^2-x+1|>1$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que $x^2-x+1=(x-\frac12)^2+\frac34>0$, basta imposar $x^2-x+1>1$. Això equival a $x(x-1)>0$ i, per tant, $A=(-\infty,0)\cup(1,+\infty)$. El conjunt no està fitat i no té suprem, ínfim, màxim ni mínim reals.
+:::
+
+**g)**
+
+$$\frac{(x-3)(x-1)}{|x+1|(x^2+9)}<0$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El denominador és positiu per a $x\neq-1$. El quocient és negatiu exactament quan $(x-3)(x-1)<0$, és a dir, $A=(1,3)$. Està fitat, amb $\inf A=1$ i $\sup A=3$, però no té ni mínim ni màxim.
+:::
+
+**h)**
+
+$$|2x^2-3x-3|<x^2-x+12$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que el membre dret és positiu, imposam les dues desigualtats $$-(x^2-x+12)<2x^2-3x-3<x^2-x+12.$$ La primera és equivalent a $3x^2-4x+9>0$, sempre certa; la segona equival a $(x-5)(x+3)<0$. Per tant $A=(-3,5)$. Està fitat, $\inf A=-3$ i $\sup A=5$, sense mínim ni màxim.
+:::
+
+**i)**
+
+$$|x|+|x+2|<4$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Separam els casos $x<-2$, $-2\leq x<0$ i $x\geq0$. Obtenim, respectivament, $-2x-2<4$, $2<4$ i $2x+2<4$. Reunint els tres casos, $$A=(-3,1).$$ Així, $\inf A=-3$, $\sup A=1$, i no existeixen ni mínim ni màxim.
+:::
+
+**j)**
+
+$$\left|\frac4{3x}-\frac5{2x}\right|>5$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $x\neq0$, $$\left|\frac4{3x}-\frac5{2x}\right|=\frac7{6|x|}>5
+\quad\Longleftrightarrow\quad 0<|x|<\frac7{30}.$$ Per tant, $A=(-\tfrac7{30},0)\cup(0,\tfrac7{30})$. Està fitat, amb $\inf A=-\frac7{30}$ i $\sup A=\frac7{30}$, però cap dels dos valors pertany a $A$, i no té mínim ni màxim.
+:::
+
+### Exercici 3
+
+Calculau, quan existeixin, el suprem, l’ínfim, el màxim i el mínim dels conjunts següents:
+
+**a)**
+
+$$A=\{r\in\mathbb Q:2r^3-1<15\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que la funció cúbica és estrictament creixent, $2r^3-1<15$ equival a $r<2$. Així, $A=\mathbb Q\cap(-\infty,2)$, amb $\sup A=2$ i sense màxim. No està fitat inferiorment, i no té ínfim real ni mínim.
+:::
+
+**b)**
+
+$$B=\{x\in\mathbb R\setminus\mathbb Q:x^2+x\leq12\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Factoritzant, $(x+4)(x-3)\leq0$ dona $-4\leq x\leq3$. Per tant, $B=([-4,3]\setminus\mathbb Q)$. Els irracionals s'apropen tant com vulguem a tots dos extrems, de manera que $\inf B=-4$ i $\sup B=3$. Com que els dos extrems són racionals, no pertanyen al conjunt: no hi ha mínim ni màxim.
+:::
+
+**c)**
+
+$$C=\left\{x\in\mathbb R:\frac1{2x+1}>\frac12\right\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El membre dret és positiu; per tant, necessàriament $2x+1>0$. Multiplicant per aquest denominador positiu, $2>2x+1$, d'on $x<\frac12$. Així, $C=(-\frac12,\frac12)$, $\inf C=-\frac12$, $\sup C=\frac12$, sense mínim ni màxim.
+:::
+
+**d)**
+
+$$D=\left\{\frac1n+(-1)^n:n\in\mathbb Z^+\right\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Si $n$ és parell, els elements són $1+1/n$; el més gran correspon a $n=2$ i val $3/2$. Si $n$ és senar, són $-1+1/n$, que s'apropen a $-1$ quan $n$ creix, sense arribar-hi. Per tant, $\sup D=\max D=3/2$ i $\inf D=-1$, però no existeix el mínim.
+:::
+
+### Exercici 4
+
+Calculau el terme general de les successions següents, començant per $n=1$:
+
+**a)**
+
+$$\{6,1,-4,-9,\ldots\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+És una progressió aritmètica de diferència $-5$. Per tant, $a_n=6-5(n-1)=11-5n$.
+:::
+
+**b)**
+
+$$\left\{\frac23,-\frac29,\frac2{27},\ldots\right\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Cada terme es multiplica per $-1/3$: $a_n=\frac23\left(-\frac13\right)^{n-1}$.
+:::
+
+**c)**
+
+$$\left\{3,\frac12,-9,\frac14,27,\ldots\right\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Les posicions senars segueixen una progressió geomètrica de raó $-3$, mentre que a les posicions parelles obtenim $1/n$. Per tant, $$a_n=\begin{cases}3(-3)^{(n-1)/2},&n\text{ senar},\\\frac1n,&n\text{ parell}.\end{cases}$$
+:::
+
+**d)**
+
+$$\{5\cdot1,11\cdot3,17\cdot5,23\cdot7,\ldots\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Els primers factors són $6n-1$ i els segons $2n-1$. Així, $a_n=(6n-1)(2n-1)$.
+:::
+
+**e)**
+
+$$\left\{1,\frac12,\frac13,\frac23,\frac15,\frac34,\frac17,\frac45,\ldots\right\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Distingim les posicions senars de les parelles: $$a_{2k-1}=\frac1{2k-1},\qquad a_{2k}=\frac{k}{k+1},\qquad k\geq1.$$
+:::
+
+**f)**
+
+$$\left\{\frac23,\frac58,\frac{10}{13},\frac{17}{18},\frac{26}{23},\ldots\right\}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Els numeradors són $n^2+1$ i els denominadors $5n-2$. Per tant, $a_n=\frac{n^2+1}{5n-2}$.
+:::
+
+### Exercici 5
+
+Estudiau la convergència de les successions següents:
+
+**a)**
+
+$$a_n=\frac{2n}{7n+3}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Dividint el numerador i el denominador per $n$, $$\lim_{n\to\infty}a_n=\lim_{n\to\infty}\frac2{7+3/n}=\frac27.$$ És convergent.
+:::
+
+**b)**
+
+$$a_n=\frac{n^2-1}{2}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El terme principal és $n^2/2$, que tendeix a $+\infty$. Per tant, $a_n\to+\infty$ i la successió no és convergent en $\mathbb R$.
+:::
+
+**c)**
+
+$$a_n=\frac{(-1)^n(3n+2)}{n+3}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El quocient $(3n+2)/(n+3)$ tendeix a $3$. En canvi, la subsuccessió de termes parells tendeix a $3$ i la dels senars a $-3$. Com que tenen límits diferents, la successió no convergeix.
+:::
+
+**d)**
+
+$$a_n=\frac14+\frac1{4^2}+\cdots+\frac1{4^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+És la suma d'una progressió geomètrica: $$a_n=\frac{\frac14(1-(\frac14)^n)}{1-\frac14}=\frac13(1-4^{-n}).$$ Com que $4^{-n}\to0$, és convergent i el seu límit és $1/3$.
+:::
+
+### Exercici 6
+
+Calculau el límit següent segons els valors del paràmetre $\lambda\in\mathbb R$:
+
+$$\lim_{n\to\infty}\left(\sqrt{n^2+n-1}-\lambda n\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Separant la part principal, escrivim $$\sqrt{n^2+n-1}-\lambda n=(1-\lambda)n+\left(\sqrt{n^2+n-1}-n\right).$$ Racionalitzant el segon sumand, $$\sqrt{n^2+n-1}-n=\frac{n-1}{\sqrt{n^2+n-1}+n}
+=\frac{1-1/n}{\sqrt{1+1/n-1/n^2}+1}\longrightarrow\frac12.$$ Per tant, $$\lim_{n\to\infty}(\sqrt{n^2+n-1}-\lambda n)=
+\begin{cases}+\infty,&\lambda<1,\\\frac12,&\lambda=1,\\-\infty,&\lambda>1.\end{cases}$$
+:::
+
+### Exercici 7
+
+Determinau el valor de $\lambda\in\mathbb R$ perquè es compleixi el límit següent:
+
+$$\lim_{n\to\infty}\left(\frac{n+\lambda}{n-\lambda}\right)^n=4$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $n$ prou gran, el quocient és positiu i el podem escriure com $$\left(1+\frac{2\lambda}{n-\lambda}\right)^n.$$ Aplicam el límit de la forma $(1+t_n)^{1/t_n}\to\mathrm e$ amb $t_n=2\lambda/(n-\lambda)$. Quan $\lambda\neq0$, $$\left(1+t_n\right)^n=\left[(1+t_n)^{1/t_n}\right]^{nt_n}\longrightarrow\mathrm e^{2\lambda},$$ perquè $nt_n\to2\lambda$. Si $\lambda=0$, l'expressió val sempre $1$ i s'obté el mateix resultat. Imposant $\mathrm e^{2\lambda}=4$, resulta $\lambda=\ln2$.
+:::
+
+### Exercici 8
+
+Sabent que $a,b\in\mathbb R$ satisfan $|a|<1$ i $|b|<1$, calculau:
+
+$$\lim_{n\to\infty}\frac{1+a+a^2+\cdots+a^n}{1+b+b^2+\cdots+b^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+La fórmula de la suma geomètrica dona $$1+a+\cdots+a^n=\frac{1-a^{n+1}}{1-a},\qquad
+1+b+\cdots+b^n=\frac{1-b^{n+1}}{1-b}.$$ Com que $|a|<1$ i $|b|<1$, tenim $a^{n+1}\to0$ i $b^{n+1}\to0$. El límit demanat és $$\frac{1-b}{1-a}.$$
+:::
+
+### Exercici 9
+
+Sabent que $a_n\to a$, amb $a\in\mathbb R\setminus\{0\}$, calculau:
+
+$$\lim_{n\to\infty}\frac{\ln n}{\frac{a_1}{1}+\frac{a_2}{2}+\cdots+\frac{a_n}{n}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Consideram primer el quocient invers. Definim $A_n=\sum_{k=1}^n a_k/k$ i $B_n=\ln n$. La successió $B_n$ és positiva per a $n\geq2$, estrictament creixent i tendeix a $+\infty$, com exigeix el criteri de Stolz. Aleshores, $$\frac{A_{n+1}-A_n}{B_{n+1}-B_n}
+=\frac{a_{n+1}/(n+1)}{\ln(n+1)-\ln n}
+=\frac{a_{n+1}}{(n+1)\ln(1+1/n)}\longrightarrow a,$$ perquè $(1+1/n)^n\to\mathrm e$ i, prenent logaritmes, $n\ln(1+1/n)\to1$. Per Stolz, $A_n/\ln n\to a$. Com que $a\neq0$, podem invertir i concloure que el límit demanat és $1/a$.
+:::
+
+### Exercici 10
+
+Utilitzau el criteri de Stolz per provar les propietats següents:
+
+**a)**
+
+Si $\lim_{n\to\infty}a_n=a$, aleshores $$\lim_{n\to\infty}\frac{a_1+a_2+\cdots+a_n}{n}=a.$$ (Criteri de la mitjana aritmètica.)
+
+::: {.callout-note collapse="true" title="Solució"}
+Posam $A_n=a_1+\cdots+a_n$ i $B_n=n$. El denominador és positiu, estrictament creixent i tendeix a $+\infty$. Com que $$\frac{A_{n+1}-A_n}{B_{n+1}-B_n}=a_{n+1}\longrightarrow a,$$ el criteri de Stolz assegura que $A_n/B_n\to a$, com volíem provar.
+:::
+
+**b)**
+
+Si $a_n>0$ per a tot $n$ i $\lim_{n\to\infty}a_n=a$, aleshores $$\lim_{n\to\infty}\sqrt[n]{a_1a_2\cdots a_n}=a.$$ (Criteri de la mitjana geomètrica.)
+
+::: {.callout-note collapse="true" title="Solució"}
+Si $a>0$, aplicam logaritmes i consideram $A_n=\ln a_1+\cdots+\ln a_n$ i $B_n=n$. Per Stolz, $$\lim_{n\to\infty}\frac{A_n}{n}
+=\lim_{n\to\infty}\ln a_{n+1}=\ln a.$$ Prenent exponencials, $$\sqrt[n]{a_1\cdots a_n}=\exp\left(\frac{A_n}{n}\right)\longrightarrow a.$$ Si $a=0$, fixam $\varepsilon>0$. Per a algun $N$, $0<a_k<\varepsilon$ si $k\geq N$. Escrivint $C=a_1\cdots a_{N-1}>0$, per a $n\geq N$ tenim $$0<\sqrt[n]{a_1\cdots a_n}\leq C^{1/n}\varepsilon^{(n-N+1)/n}\longrightarrow\varepsilon.$$ Per tant, existeix $N'\geq N$ tal que $0<\sqrt[n]{a_1\cdots a_n}<2\varepsilon$ per a tot $n\geq N'$. Com que $\varepsilon>0$ és arbitrari, el límit és $0$.
+:::
+
+### Exercici 11
+
+Calculau els límits següents:
+
+**a)**
+
+$$\lim_{n\to\infty}\frac{\sqrt n}{\sqrt{n+\sqrt{n+\sqrt n}}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Traient $\sqrt n$ del denominador, $$\frac{\sqrt n}{\sqrt{n+\sqrt{n+\sqrt n}}}
+=\frac1{\sqrt{1+\frac{\sqrt{n+\sqrt n}}{n}}}.$$ Ara $\frac{\sqrt{n+\sqrt n}}n=\frac{\sqrt{1+n^{-1/2}}}{\sqrt n}\to0$, i el límit és $1$.
+:::
+
+**b)**
+
+$$\lim_{n\to\infty}\left(\frac{n^3}{2n^2-n}-\frac{n^2}{2n+1}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Posam denominador comú i simplificam: $$\frac{n^3}{n(2n-1)}-\frac{n^2}{2n+1}
+=\frac{n^2(2n+1)-n^2(2n-1)}{(2n-1)(2n+1)}
+=\frac{2n^2}{4n^2-1}\longrightarrow\frac12.$$
+:::
+
+**c)**
+
+$$\lim_{n\to\infty}n\left(\frac{1+(-1)^n}{3}\right)^n$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Si $n$ és senar, l'expressió és $0$. Si $n$ és parell, val $n(2/3)^n$, que tendeix a $0$ perquè la potència geomètrica domina el factor $n$ (per exemple, aplicant el criteri de la successió decreixent en el límit). Per tant, les dues subsuccessions tendeixen a $0$ i el límit és $0$.
+:::
+
+**d)**
+
+$$\lim_{n\to\infty}\left(3(-1.8)^n-5\cdot1.5^n\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Traient factor $1.8^n$, $$1.8^n\left(3(-1)^n-5(5/6)^n\right).$$ El terme entre parèntesis tendeix a $3$ pels índexs parells i a $-3$ pels senars. Per tant, les subsuccessions parella i senar tendeixen, respectivament, a $+\infty$ i $-\infty$. El límit no existeix.
+:::
+
+**e)**
+
+$$\lim_{n\to\infty}\left(\sqrt{n^2+5}-\sqrt{2n^2}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que $n>0$, $$\sqrt{n^2+5}-\sqrt{2n^2}
+=n\left(\sqrt{1+5/n^2}-\sqrt2\right).$$ El factor entre parèntesis tendeix a $1-\sqrt2<0$, de manera que el límit és $-\infty$.
+:::
+
+**f)**
+
+$$\lim_{n\to\infty}\frac{(-4)^n+2^{n+1}}{3^n+(-4)^{n+1}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Dividim per $(-4)^n$: $$\frac{1+2(-1/2)^n}{(-3/4)^n-4}\longrightarrow-\frac14.$$ Hem emprat que les potències de base de valor absolut menor que $1$ tendeixen a $0$.
+:::
+
+**g)**
+
+$$\lim_{n\to\infty}(n^2+1)^{1/n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Escrivim $a_n=(n^2+1)^{1/n}>0$. Aleshores $$\ln a_n=\frac{\ln(n^2+1)}n
+=\frac{2\ln n+\ln(1+1/n^2)}n\longrightarrow0,$$ perquè $\ln n/n\to0$. En conseqüència, $a_n\to\mathrm e^0=1$.
+:::
+
+**h)**
+
+$$\lim_{n\to\infty}\frac{2(n+1)5^{n+1}}{8n5^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Simplificant la potència, $$\frac{2(n+1)5^{n+1}}{8n5^n}=\frac54\frac{n+1}{n}\longrightarrow\frac54.$$
+:::
+
+**i)**
+
+$$\lim_{n\to\infty}\sqrt[n]{\frac{7n^2+2}{3n^2+n+1}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El quocient dins l'arrel tendeix a $7/3>0$. Per tant, a partir d'un cert terme queda comprès entre dues constants positives, les arrels $n$-èsimes de les quals tendeixen a $1$. Pel criteri del sandvitx, el límit és $1$.
+:::
+
+**j)**
+
+$$\lim_{n\to\infty}\left(\sqrt{\frac{n+1}{n}}\right)^{\frac1{\sqrt{n+1}-\sqrt n}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+L'expressió és positiva. Si $a_n$ és aquesta potència, racionalitzam l'exponent i prenem logaritmes: $$\begin{aligned}
+\ln a_n&=\frac{\frac12\ln(1+1/n)}{\sqrt{n+1}-\sqrt n}\\
+&=\frac{\sqrt{n+1}+\sqrt n}{2}\ln(1+1/n).
+\end{aligned}$$ Reescrivim aquesta expressió com $\frac{\sqrt{n+1}+\sqrt n}{2n}\,[n\ln(1+1/n)]$. El primer factor tendeix a $0$ i el segon a $1$ per la definició del nombre $\mathrm e$. Així, $\ln a_n\to0$ i $a_n\to1$.
+:::
+
+**k)**
+
+$$\lim_{n\to\infty}\left(\sqrt2\cdot\sqrt[4]{2}\cdot\sqrt[8]{2}\cdots\sqrt[2^n]{2}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Convertim el producte en una potència de $2$: $$2^{\frac12+\frac14+\cdots+\frac1{2^n}}
+=2^{1-2^{-n}}\longrightarrow2.$$
+:::
+
+**l)**
+
+$$\lim_{n\to\infty}\left(\frac{n}{n^2+1}+\frac{n}{n^2+2}+\cdots+\frac{n}{n^2+n}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Tots els $n$ sumands estan compresos entre $n/(n^2+n)$ i $n/(n^2+1)$. Per tant, $$\frac{n^2}{n^2+n}\leq\sum_{k=1}^n\frac{n}{n^2+k}\leq\frac{n^2}{n^2+1}.$$ Els dos extrems tendeixen a $1$. Pel criteri del sandvitx, el límit és $1$.
+:::
+
+**m)**
+
+$$\lim_{n\to\infty}\left(n^3-n^2\ln(3^n)+3^{-n}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que $\ln(3^n)=n\ln3$, tenim $$n^3-n^2\ln(3^n)+3^{-n}=n^3(1-\ln3)+3^{-n}.$$ Com que $\ln3>1$, el coeficient $1-\ln3$ és negatiu i el límit és $-\infty$.
+:::
+
+**n)**
+
+$$\lim_{n\to\infty}\frac{3^n n-5n^2}{2n(-2)^n+8n^3}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Dividint el numerador i el denominador per $n(-2)^n$, $$\frac{(-3/2)^n-5n/(-2)^n}{2+8n^2/(-2)^n}.$$ Els termes amb $n/(-2)^n$ i $n^2/(-2)^n$ tendeixen a $0$, mentre que $(-3/2)^n$ té mòdul creixent i alterna de signe. El quocient tendeix a $+\infty$ pels índexs parells i a $-\infty$ pels senars. No existeix el límit.
+:::
+
+**o)**
+
+$$\lim_{n\to\infty}\frac{1^2+2^2+3^2+\cdots+n^2}{n^3}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Empram la identitat de la suma dels quadrats, que també es prova per inducció en l'exercici 15: $$\frac{1^2+\cdots+n^2}{n^3}
+=\frac{n(n+1)(2n+1)}{6n^3}
+=\frac{(1+1/n)(2+1/n)}6\longrightarrow\frac13.$$
+:::
+
+**p)**
+
+$$\lim_{n\to\infty}\frac{2^n}{n!}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Definim $a_n=2^n/n!>0$. El quocient de termes consecutius satisfà $$\frac{a_{n+1}}{a_n}=\frac2{n+1}\longrightarrow0<1.$$ Pel criteri de la successió decreixent en el límit, $a_n\to0$.
+:::
+
+**q)**
+
+$$\lim_{n\to\infty}\left(\frac12+\frac16+\frac1{12}+\cdots+\frac1{n(n+1)}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Descomponem en fraccions simples: $$\frac1{k(k+1)}=\frac1k-\frac1{k+1}.$$ La suma és telescòpica, $$\sum_{k=1}^n\frac1{k(k+1)}=1-\frac1{n+1}\longrightarrow1.$$
+:::
+
+### Exercici 12
+
+Calculau els límits següents:
+
+**a)**
+
+$$\lim_{n\to\infty}\frac{n^2\sqrt n}{1+2\sqrt2+3\sqrt3+\cdots+n\sqrt n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Aplicam Stolz al quocient invers, amb $A_n=\sum_{k=1}^n k\sqrt k$ i $B_n=n^2\sqrt n$. El denominador $B_n$ és positiu, estrictament creixent i tendeix a $+\infty$. Posant $s=\sqrt n$ i $t=\sqrt{n+1}$, obtenim $$\frac{A_{n+1}-A_n}{B_{n+1}-B_n}
+=\frac{t^3}{t^5-s^5}
+=\frac{t^3(t+s)}{t^4+t^3s+t^2s^2+ts^3+s^4}\longrightarrow\frac25,$$ perquè $t^2-s^2=1$ i $s/t\to1$. Per Stolz, $A_n/B_n\to2/5$. Invertint, el límit demanat és $5/2$.
+:::
+
+**b)**
+
+$$\lim_{n\to\infty}\frac{(-5)^{n+1}+4^{n+1}}{3^n+(-2)^{n+1}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Traiem factors de les potències de valor absolut més gran. Podem escriure $$\frac{(-5)^{n+1}[1+(-4/5)^{n+1}]}{3^n[1-2(-2/3)^n]}.$$ El factor entre claudàtors de cada membre tendeix a $1$, però $(-5)^{n+1}/3^n$ alterna de signe i té mòdul creixent. La successió no té límit: pels $n$ parells tendeix a $-\infty$ i pels $n$ senars a $+\infty$.
+:::
+
+**c)**
+
+$$\lim_{n\to\infty}\frac{n3^n(\sqrt{n+1}-\sqrt n)}{3^n\sqrt{n+1}+2^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Dividim per $3^n$ i racionalitzam: $$\frac{n(\sqrt{n+1}-\sqrt n)}{\sqrt{n+1}+(2/3)^n}
+=\frac{n}{(\sqrt{n+1}+\sqrt n)(\sqrt{n+1}+(2/3)^n)}.$$ Dividint els dos factors del denominador per $\sqrt n$, obtenim el límit $$\frac1{(\sqrt{1+1/n}+1)(\sqrt{1+1/n}+(2/3)^n/\sqrt n)}\longrightarrow\frac12.$$
+:::
+
+**d)**
+
+$$\lim_{n\to\infty}\frac{n+\sin(5n!)}{5n+3}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que $-1\leq\sin(5n!)\leq1$, $$\frac{n-1}{5n+3}\leq\frac{n+\sin(5n!)}{5n+3}\leq\frac{n+1}{5n+3}.$$ Ambdós extrems tendeixen a $1/5$. Pel criteri del sandvitx, el límit és $1/5$.
+:::
+
+**e)**
+
+$$\lim_{n\to\infty}\frac{2^3+\frac{3^4}{2^3}+\frac{4^5}{3^4}+\cdots+\frac{n^{n+1}}{(n-1)^n}}{n^2}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Sigui $A_n=\sum_{k=2}^n\frac{k^{k+1}}{(k-1)^k}$ i $B_n=n^2$. El denominador és positiu, estrictament creixent i tendeix a $+\infty$. Per Stolz, $$\begin{aligned}
+\lim_{n\to\infty}\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+&=\lim_{n\to\infty}\frac{n^{n+1}}{(n-1)^n(2n-1)}\\
+&=\lim_{n\to\infty}\frac{n}{2n-1}\left(1+\frac1{n-1}\right)^n=\frac{\mathrm e}{2}.
+\end{aligned}$$ Per tant, aquest és també el límit del quocient original.
+:::
+
+**f)**
+
+$$\lim_{n\to\infty}\left(1+\ln\left(\frac{n^2-6n+1}{n^2-n-7}\right)\right)^{3n+6}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+La fracció del logaritme tendeix a $1$ i podem reescriure-la com $$\frac{n^2-6n+1}{n^2-n-7}=1+\frac{-5n+8}{n^2-n-7}.$$ Posam $t_n=\frac{-5n+8}{n^2-n-7}$, $r_n=1+t_n$ i $u_n=\ln r_n$. Tenim $t_n\to0$, $nt_n\to-5$ i $u_n\to0$. Pel límit exponencial estudiat a classe, $$r_n^n=(1+t_n)^n\longrightarrow\mathrm e^{-5}.$$ Prenent logaritmes, $n\ln r_n\to-5$. Com que $u_n=\ln r_n$, deduïm que $(3n+6)u_n\to-15$. Aplicam ara el límit de la forma $(1+u_n)^{1/u_n}\to\mathrm e$: $$ (1+u_n)^{3n+6}\longrightarrow\mathrm e^{-15}. $$
+:::
+
+**g)**
+
+$$\lim_{n\to\infty}\frac{\ln\left(\frac25\right)^2+\ln\left(\frac36\right)^3+\cdots+\ln\left(\frac n{n+3}\right)^n}{\sqrt{n^2-1}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+L'escriptura de l'enunciat pot donar lloc a dues interpretacions. Si les potències corresponen als arguments dels logaritmes, és a dir, si el sumand general és $$\ln\left[\left(\frac{k}{k+3}\right)^k\right]=k\ln\left(\frac{k}{k+3}\right),$$ consideram $A_n=\sum_{k=2}^n k\ln\left(\frac{k}{k+3}\right)$. Aplicam Stolz a $A_n/n$, perquè $n$ és positiu, estrictament creixent i tendeix a $+\infty$: $$A_n-A_{n-1}=n\ln\left(1-\frac3{n+3}\right)\longrightarrow-3,$$ ja que $\left(1-\frac3{n+3}\right)^n\to\mathrm e^{-3}$ pel límit exponencial, i podem prendre logaritmes. Per Stolz, $A_n/n\to-3$. Com que $n/\sqrt{n^2-1}\to1$, el límit demanat és $-3$.
+
+Si, en canvi, les potències afecten el valor del logaritme, el sumand és $\left[\ln\left(\frac{k}{k+3}\right)\right]^k$. Per a $k\geq2$ tenim $\left|\ln\left(\frac{k}{k+3}\right)\right|\leq\ln(5/2)<1$. Per tant, els valors absoluts de les sumes parcials estan fitats per una suma geomètrica convergent, mentre que $\sqrt{n^2-1}\to+\infty$. Amb aquesta interpretació, el límit seria $0$.
+:::
+
+**h)**
+
+$$\lim_{n\to\infty}\sqrt[n]{5^n+3^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Traiem $5^n$ dins l'arrel: $$\sqrt[n]{5^n+3^n}=5\sqrt[n]{1+(3/5)^n}.$$ El factor dins l'arrel tendeix a $1$ i les seves arrels $n$-èsimes també tendeixen a $1$. El límit és $5$.
+:::
+
+**i)**
+
+$$\lim_{n\to\infty}\frac{\ln(n+2)-\ln n}{\ln(n+1)-\ln n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Escrivim el quocient com $$\frac{\ln(1+2/n)}{\ln(1+1/n)}
+=2\frac{\ln(1+2/n)}{2/n}\frac{1/n}{\ln(1+1/n)}\longrightarrow2,$$ perquè, gràcies al límit exponencial $\left(1+\frac cn\right)^n\to\mathrm e^c$, tenim $n\ln(1+c/n)\to c$ per a $c=1,2$.
+:::
+
+**j)**
+
+$$\lim_{n\to\infty}\left(\frac1{n^2}+\frac1{(n+1)^2}+\cdots+\frac1{(2n)^2}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+La suma té $n+1$ termes no negatius, cadascun menor o igual que $1/n^2$. Per tant, $$0\leq\sum_{k=n}^{2n}\frac1{k^2}\leq\frac{n+1}{n^2}\longrightarrow0.$$ Pel criteri del sandvitx, el límit és $0$.
+:::
+
+**k)**
+
+$$\lim_{n\to\infty}\frac{3+\cos(5n^2-2n+1)}{\sqrt n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Com que $2\leq3+\cos(5n^2-2n+1)\leq4$, $$0\leq\frac{3+\cos(5n^2-2n+1)}{\sqrt n}\leq\frac4{\sqrt n}\longrightarrow0.$$ El límit és $0$ pel criteri del sandvitx.
+:::
+
+### Exercici 13
+
+Calculau els límits següents:
+
+**a)**
+
+$$\lim_{n\to\infty}\left(\frac34\cdot\frac{1+3^2+5^2+\cdots+(2n-1)^2}{n^3}\right)^{n^2}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+A partir de la fórmula de la suma de quadrats obtenim $$\sum_{k=1}^n(2k-1)^2=\frac{n(4n^2-1)}3.$$ Per tant, la base de la potència es simplifica a $$\frac34\frac{n(4n^2-1)}{3n^3}=1-\frac1{4n^2}.$$ Usant el límit exponencial $(1+t_n)^{1/t_n}\to\mathrm e$ amb $t_n=-1/(4n^2)$, $$\left(1-\frac1{4n^2}\right)^{n^2}\longrightarrow\mathrm e^{-1/4}. $$
+:::
+
+**b)**
+
+$$\lim_{n\to\infty}\left(\frac2n+\frac3{2n}+\frac4{3n}+\cdots+\frac{n+1}{n^2}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El terme amb índex $k$ és $(k+1)/(kn)$. Així, $$\sum_{k=1}^n\frac{k+1}{kn}=1+\frac1n\sum_{k=1}^n\frac1k.$$ Per Stolz, amb denominador $n$ estrictament creixent i divergent, $$\lim_{n\to\infty}\frac{1+\frac12+\cdots+\frac1n}{n}
+=\lim_{n\to\infty}\frac{1/n}{1}=0.$$ El límit demanat és $1$.
+:::
+
+**c)**
+
+$$\lim_{n\to\infty}\frac{\ln1+\ln2+\cdots+\ln n}{n^2}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El numerador és $A_n=\ln(n!)$ i el denominador $B_n=n^2$, que compleix les hipòtesis de Stolz. Aleshores, $$\frac{A_n-A_{n-1}}{B_n-B_{n-1}}=\frac{\ln n}{2n-1}\longrightarrow0.$$ Per Stolz, el límit és $0$.
+:::
+
+**d)**
+
+$$\lim_{n\to\infty}\frac{\ln((n+1)!)}{\ln((n+1)^n)}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Escrivim el denominador com $B_n=n\ln(n+1)$, que és positiu, estrictament creixent i divergent. Prenent $A_n=\ln((n+1)!)$, el criteri de Stolz dona $$\begin{aligned}
+\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+&=\frac{\ln(n+1)}{n\ln(n+1)-(n-1)\ln n}\\
+&=\frac{\ln(n+1)}{\ln(n+1)+(n-1)\ln(1+1/n)}\longrightarrow1,
+\end{aligned}$$ perquè el segon sumand del denominador tendeix a $1$, mentre que $\ln(n+1)\to+\infty$. El límit és $1$.
+:::
+
+**e)**
+
+$$\lim_{n\to\infty}\frac{1+2^2+3^3+\cdots+n^n}{n^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Posam $A_n=\sum_{k=1}^n k^k$ i $B_n=n^n$, positiu, estrictament creixent i divergent. Per Stolz, $$\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+=\frac{n^n}{n^n-(n-1)^{n-1}}
+=\frac1{1-\frac1n(1-1/n)^{n-1}}\longrightarrow1.$$ Així, el límit demanat és $1$.
+:::
+
+**f)**
+
+$$\lim_{n\to\infty}\left(\frac1{\sqrt n\sqrt{n^2+1}}+\frac1{\sqrt n\sqrt{n^2+2}}+\cdots+\frac1{\sqrt n\sqrt{n^2+n}}\right)$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Hi ha $n$ termes, tots positius, i $\sqrt{n^2+k}\geq n$ per a $k\geq1$. Per tant, $$0\leq\sum_{k=1}^n\frac1{\sqrt n\sqrt{n^2+k}}\leq\frac{n}{n\sqrt n}=\frac1{\sqrt n}\longrightarrow0.$$ Pel criteri del sandvitx, el límit és $0$.
+:::
+
+### Exercici 14
+
+Calculau els límits següents en funció del paràmetre $\alpha\in\mathbb R$:
+
+**a)**
+
+$$\lim_{n\to\infty}\frac{\alpha^n}{(n+2)(n+\alpha)5^n}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $n$ prou gran, $n+\alpha>0$. Escrivim $$\frac{\alpha^n}{(n+2)(n+\alpha)5^n}
+=\frac{(\alpha/5)^n}{(n+2)(n+\alpha)}.$$ Si $|\alpha|\leq5$, el numerador és fitat i el denominador tendeix a $+\infty$, així que el límit és $0$. Si $\alpha>5$, la potència de base major que $1$ domina el factor polinòmic i el límit és $+\infty$. Si $\alpha<-5$, el valor absolut creix sense fita però els signes alternen i el límit no existeix.
+:::
+
+**b)**
+
+$$\lim_{n\to\infty}\sqrt[n]{1+\alpha^n},\qquad\alpha>0$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Si $0<\alpha\leq1$, tenim $1\leq1+\alpha^n\leq2$, i les arrels $n$-èsimes tendeixen a $1$. Si $\alpha>1$, $$\sqrt[n]{1+\alpha^n}=\alpha\sqrt[n]{1+\alpha^{-n}}\longrightarrow\alpha.$$ Per tant, el límit és $\max\{1,\alpha\}$.
+:::
+
+**c)**
+
+$$\lim_{n\to\infty}\frac{3^n}{\alpha^n+3^{n+1}}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Dividim per $3^n$: $$\frac{3^n}{\alpha^n+3^{n+1}}=\frac1{(\alpha/3)^n+3}.$$ Si $|\alpha|<3$, el límit és $1/3$. Si $\alpha=3$, és $1/4$. Si $|\alpha|>3$, el mòdul del denominador tendeix a infinit i el límit és $0$. Finalment, si $\alpha=-3$, els termes parells valen $1/4$ i els senars $1/2$: el límit no existeix.
+:::
+
+**d)**
+
+$$\lim_{n\to\infty}\sqrt[n]{\alpha^n+\alpha^{-n}},\qquad\alpha>0$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Posam $M=\max\{\alpha,\alpha^{-1}\}>0$. Aleshores $$M^n\leq\alpha^n+\alpha^{-n}\leq2M^n.$$ Prenent arrels $n$-èsimes, $$M\leq\sqrt[n]{\alpha^n+\alpha^{-n}}\leq\sqrt[n]2\,M.$$ El criteri del sandvitx dona $\max\{\alpha,\alpha^{-1}\}$.
+:::
+
+### Exercici 15
+
+Provau les propietats següents:
+
+**a)**
+
+$$1^2+2^2+\cdots+n^2=\frac{n(n+1)(2n+1)}6$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Ho provam per inducció. Per a $n=1$, els dos membres valen $1$. Suposem que la igualtat és certa per a $n$. Afegint $(n+1)^2$ i aplicant la hipòtesi d'inducció, $$\begin{aligned}
+\sum_{k=1}^{n+1}k^2
+&=\frac{n(n+1)(2n+1)}6+(n+1)^2\\
+&=\frac{(n+1)[n(2n+1)+6(n+1)]}{6}\\
+&=\frac{(n+1)(n+2)(2n+3)}6.
+\end{aligned}$$ És precisament la fórmula per a $n+1$. Per inducció és certa per a tot $n\in\mathbb N$.
+:::
+
+**b)**
+
+La suma dels $n$ primers nombres naturals senars és $n^2$.
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $n=1$, tenim $1=1^2$. Suposem que $1+3+\cdots+(2n-1)=n^2$. Llavors $$1+3+\cdots+(2n-1)+(2n+1)=n^2+2n+1=(n+1)^2.$$ Per inducció, la suma dels $n$ primers senars és $n^2$.
+:::
+
+**c)**
+
+$$2^n<n!\quad(n\geq4),\qquad 2^n\leq(n+1)!\quad(n\in\mathbb N).$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a la primera desigualtat, el cas inicial és $n=4$: $16<24$. Si $2^n<n!$ per a un $n\geq4$, aleshores $$2^{n+1}=2\cdot2^n<2\cdot n!<(n+1)\,n!=(n+1)!,$$ perquè $n+1>2$. Per inducció queda provada.
+
+Per a la segona, $2^1=2=2!$. Si $2^n\leq(n+1)!$, multiplicant per $2$ obtenim $$2^{n+1}\leq2(n+1)!\leq(n+2)(n+1)!=(n+2)!.$$ La desigualtat també és certa per inducció.
+:::
+
+**d)**
+
+$$3^{2n+1}+2^{n+2}\text{ és múltiple de }7\quad(n\geq0).$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $n=0$, el nombre és $3+4=7$. Suposem que $3^{2n+1}+2^{n+2}$ és múltiple de $7$. L'expressió per a $n+1$ es pot escriure $$\begin{aligned}
+3^{2n+3}+2^{n+3}
+&=9\cdot3^{2n+1}+2\cdot2^{n+2}\\
+&=2(3^{2n+1}+2^{n+2})+7\cdot3^{2n+1}.
+\end{aligned}$$ Els dos sumands són múltiples de $7$. La propietat queda provada per inducció.
+:::
+
+**e)**
+
+$3$ no divideix $n^3-n+1$ per a cap $n\in\mathbb N$.
+
+::: {.callout-note collapse="true" title="Solució"}
+Podem escriure $$n^3-n+1=(n-1)n(n+1)+1.$$ El producte de tres enters consecutius és múltiple de $3$, perquè un d'ells ho és. En conseqüència, $n^3-n+1$ deixa residu $1$ en dividir per $3$ i no pot ser divisible per $3$.
+:::
+
+**f)**
+
+$$1+\frac12+\frac13+\frac14+\cdots+\frac1{2^n}\geq1+\frac n2\quad(n\in\mathbb N).$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Agrupam els termes en blocs: $$1+\left(\frac12\right)+\left(\frac13+\frac14\right)+\cdots+
+\left(\frac1{2^{n-1}+1}+\cdots+\frac1{2^n}\right).$$ El bloc d'índex $j$ conté $2^{j-1}$ termes, cadascun almenys $1/2^j$, i per això la seva suma és almenys $1/2$. Hi ha $n$ blocs després del primer terme $1$, de manera que tota la suma és almenys $1+n/2$.
+:::
+
+**g)**
+
+$n^5-n$ és múltiple de $5$ per a qualsevol $n\in\mathbb Z^+$.
+
+::: {.callout-note collapse="true" title="Solució"}
+Per a $n=1$, $1^5-1=0$. Suposem que $n^5-n$ és múltiple de $5$. Pel binomi de Newton, $$\begin{aligned}
+(n+1)^5-(n+1)
+&=(n^5-n)+5n^4+10n^3+10n^2+5n.
+\end{aligned}$$ El primer sumand és múltiple de $5$ per la hipòtesi d'inducció, i tots els altres també ho són. Queda provat per inducció.
+:::
+
+**h)**
+
+$$4^n>n^2\qquad(n\in\mathbb N).$$
+
+::: {.callout-note collapse="true" title="Solució"}
+El cas $n=1$ és $4>1$. Suposem que $4^n>n^2$. Com que $4n^2\geq(n+1)^2$ per a $n\geq1$, tenim $$4^{n+1}=4\cdot4^n>4n^2\geq(n+1)^2.$$ Així, per inducció, la desigualtat és certa per a tot $n\geq1$.
+:::
+
+### Exercici 16
+
+Una pilota es deixa caure des d’una alçada de $6$ metres i comença a botar. L’alçada de cada salt és tres quarts de l’alçada del salt anterior.
+
+**a)**
+
+Trobau una expressió que doni l’alçada del salt $n$-èsim.
+
+::: {.callout-note collapse="true" title="Solució"}
+Si comptam el primer bot després de la caiguda com a $n=1$, les alçades formen una progressió geomètrica de raó $3/4$: $$h_n=6\left(\frac34\right)^n,\qquad n\geq1.$$
+:::
+
+**b)**
+
+Determinau la distància vertical total recorreguda per la pilota.
+
+::: {.callout-note collapse="true" title="Solució"}
+La pilota recorre inicialment $6$ metres cap avall. A cada bot puja una distància $h_n$ i després torna a baixar la mateixa distància. Per tant, $$\begin{aligned}
+D&=6+2\sum_{n=1}^{\infty}h_n
+=6+12\sum_{n=1}^{\infty}\left(\frac34\right)^n\\
+&=6+12\frac{3/4}{1-3/4}=42\ \text{metres}.
+\end{aligned}$$ Hem emprat la suma d'una progressió geomètrica convergent.
+:::
+
+### Exercici 17
+
+Provau que les successions recurrents següents són convergents i calculau-ne els límits:
+
+**a)**
+
+$$\begin{cases}a_1=0,\\a_n=1+\frac{a_{n-1}}2,&n\geq2.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Els primers termes són $a_1=0$, $a_2=1$ i $a_3=3/2$, de manera que sembla que la successió és creixent. Si fos convergent amb límit $L$, de la recurrència obtendríem $$L=1+\frac L2\quad\Longrightarrow\quad L=2.$$
+
+Provam per inducció que $0\leq a_n\leq2$ per a tot $n\in\mathbb N$. Per a $n=1$, tenim $0\leq a_1=0\leq2$. Suposem que $0\leq a_n\leq2$. Aleshores, $$1\leq a_{n+1}=1+\frac{a_n}{2}\leq2,$$ i queda provada la fita per inducció.
+
+Provam també per inducció que $a_n\leq a_{n+1}$. El cas inicial és $a_1=0\leq1=a_2$. Si suposam $a_n\leq a_{n+1}$, llavors $$a_{n+1}=1+\frac{a_n}{2}\leq1+\frac{a_{n+1}}2=a_{n+2}.$$
+
+Per tant, la successió és creixent i està fitada superiorment. En conseqüència, és convergent i el seu límit és $L=2$.
+:::
+
+**b)**
+
+$$\begin{cases}a_1=1,\\a_{n+1}=\sqrt{1+2a_n}-1,&n\geq1.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Tenim $a_1=1$ i $a_2=\sqrt3-1<1$, per la qual cosa sembla que la successió és decreixent. Si convergeix a un límit $L\geq0$, la recurrència dona $$L=\sqrt{1+2L}-1\quad\Longrightarrow\quad(L+1)^2=1+2L\quad\Longrightarrow\quad L=0.$$
+
+Primer provam per inducció que $a_n\geq0$ per a tot $n$. És cert per a $n=1$. Si $a_n\geq0$, aleshores $1+2a_n\geq1$ i, per tant, $$a_{n+1}=\sqrt{1+2a_n}-1\geq0.$$
+
+Per comprovar la monotonia, provam per inducció que $a_n\geq a_{n+1}$. El cas inicial és $1>\sqrt3-1$. Suposem que $a_n\geq a_{n+1}$. D'aquí deduïm $$1+2a_n\geq1+2a_{n+1}\quad\Longrightarrow\quad
+\sqrt{1+2a_n}-1\geq\sqrt{1+2a_{n+1}}-1,$$ que és precisament $a_{n+1}\geq a_{n+2}$.
+
+Així, la successió és decreixent i està fitada inferiorment per $0$. Per tant, convergeix i el límit és $L=0$.
+:::
+
+**c)**
+
+$$\begin{cases}a_1=\frac12,\\a_{n+1}=\frac{6+a_n^3}{7},&n\geq1.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Calculam $a_1=1/2$ i $a_2=7/8$, cosa que suggereix que la successió és creixent. Si convergeix a $L$, necessàriament $$L=\frac{6+L^3}{7}\quad\Longleftrightarrow\quad
+(L-1)(L-2)(L+3)=0.$$ Els possibles límits són, per tant, $1$, $2$ i $-3$.
+
+Provam per inducció que $0\leq a_n\leq1$. Per a $n=1$ és cert. Si $0\leq a_n\leq1$, tenim $0\leq a_n^3\leq1$ i, així, $$0\leq\frac67\leq a_{n+1}=\frac{6+a_n^3}{7}\leq1.$$
+
+Ara provam per inducció que $a_n\leq a_{n+1}$. Per a $n=1$, $1/2\leq7/8$. Si $a_n\leq a_{n+1}$, com que ambdós termes són no negatius, $$a_n^3\leq a_{n+1}^3\quad\Longrightarrow\quad
+\frac{6+a_n^3}{7}\leq\frac{6+a_{n+1}^3}{7}\quad\Longrightarrow\quad
+a_{n+1}\leq a_{n+2}.$$
+
+La successió és creixent i està fitada superiorment per $1$, de manera que convergeix. Com que el límit pertany a $[0,1]$, l'única possibilitat és $L=1$.
+:::
+
+**d)**
+
+$$\begin{cases}a_1=\frac34,\\a_{n+1}=\frac{1+2a_n^2}{3},&n\geq1.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Els dos primers termes són $a_1=3/4$ i $a_2=17/24<3/4$, de manera que sembla que la successió és decreixent. Si convergeix a $L$, la recurrència exigeix $$3L=1+2L^2\quad\Longleftrightarrow\quad(2L-1)(L-1)=0,$$ amb els possibles límits $L=1/2$ i $L=1$.
+
+Provam per inducció que $1/2\leq a_n\leq3/4$ per a tot $n$. El cas inicial és immediat. Si $1/2\leq a_n\leq3/4$, aleshores $$\frac14\leq a_n^2\leq\frac9{16}\quad\Longrightarrow\quad
+\frac12\leq a_{n+1}=\frac{1+2a_n^2}{3}\leq\frac{17}{24}<\frac34.$$
+
+Provam ara per inducció que $a_n\geq a_{n+1}$. La desigualtat és certa per a $n=1$. Si $a_n\geq a_{n+1}$, com que tots dos termes són positius, tenim $$a_n^2\geq a_{n+1}^2\quad\Longrightarrow\quad
+\frac{1+2a_n^2}{3}\geq\frac{1+2a_{n+1}^2}{3}\quad\Longrightarrow\quad
+a_{n+1}\geq a_{n+2}.$$
+
+Per tant, la successió és decreixent i està fitada inferiorment per $1/2$, i convergeix. Com que el límit és a $[1/2,3/4]$, resulta $L=1/2$.
+:::
+
+### Exercici 18
+
+Provau que les successions recurrents següents són convergents i calculau-ne els límits:
+
+**a)**
+
+$$\begin{cases}a_1=3,\\a_{n+1}=\frac{3+3a_n}{3+a_n},&n\geq1.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Calculam $a_1=3$ i $a_2=2$, de manera que sembla que la successió és decreixent. Si convergeix a $L$, tendrem $$L=\frac{3+3L}{3+L}\quad\Longrightarrow\quad L^2=3.$$ Com que els termes són positius, el possible límit és $L=\sqrt3$.
+
+Provam per inducció que $a_n\geq\sqrt3$. El cas inicial és cert, ja que $3\geq\sqrt3$. Suposem que $a_n\geq\sqrt3$. Com que $3+a_n>0$, podem escriure $$\begin{aligned}
+a_{n+1}-\sqrt3
+&=\frac{3+3a_n}{3+a_n}-\sqrt3\\
+&=\frac{(3-\sqrt3)(a_n-\sqrt3)}{3+a_n}\geq0.
+\end{aligned}$$ Així, la fita inferior queda provada.
+
+Per provar la monotonia, començam amb $a_1=3\geq2=a_2$. Suposem que $a_n\geq a_{n+1}$. Restant les dues expressions de la recurrència, s'obté $$\begin{aligned}
+a_{n+1}-a_{n+2}
+&=\frac{3+3a_n}{3+a_n}-\frac{3+3a_{n+1}}{3+a_{n+1}}\\
+&=\frac{6(a_n-a_{n+1})}{(3+a_n)(3+a_{n+1})}\geq0.
+\end{aligned}$$ Per tant, per inducció, $a_n\geq a_{n+1}$ per a tot $n$.
+
+La successió és decreixent i està fitada inferiorment per $\sqrt3$, de manera que convergeix i el seu límit és $L=\sqrt3$.
+:::
+
+**b)**
+
+$$\begin{cases}a_1=7,\\a_{n+1}=\sqrt{\frac{a_n^2+2}{a_n+2}},&n\geq1.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Tenim $a_1=7$ i $a_2=\sqrt{17/3}<7$, així que sembla que la successió és decreixent. Si és convergent amb límit $L$, i tenint en compte que els termes són positius, obtenim $$L^2=\frac{L^2+2}{L+2}\quad\Longleftrightarrow\quad
+(L-1)(L^2+2L+2)=0.$$ El segon factor és sempre positiu; per tant, l'únic possible límit real és $L=1$.
+
+Provam per inducció que $a_n\geq1$. Per a $n=1$ és immediat. Si $a_n\geq1$, aleshores $$\begin{aligned}
+a_{n+1}^2-1
+&=\frac{a_n^2+2}{a_n+2}-1
+=\frac{a_n(a_n-1)}{a_n+2}\geq0.
+\end{aligned}$$ Com que $a_{n+1}$ és positiu, també tenim $a_{n+1}\geq1$.
+
+Provam ara que $a_n\geq a_{n+1}$ per inducció. Ja hem comprovat que $a_1\geq a_2$. Suposem $a_n\geq a_{n+1}$. Per la recurrència, $$\begin{aligned}
+a_{n+1}^2-a_{n+2}^2
+&=\frac{a_n^2+2}{a_n+2}-\frac{a_{n+1}^2+2}{a_{n+1}+2}\\
+&=\frac{(a_n-a_{n+1})(a_na_{n+1}+2a_n+2a_{n+1}-2)}{(a_n+2)(a_{n+1}+2)}\geq0.
+\end{aligned}$$ La darrera desigualtat és certa perquè $a_n\geq a_{n+1}\geq1$. Com que $a_{n+1}$ i $a_{n+2}$ són positius, deduïm que $a_{n+1}\geq a_{n+2}$, i la inducció queda completada.
+
+Així, la successió és decreixent i està fitada inferiorment per $1$. Per tant, convergeix i el seu límit és $L=1$.
+:::
+
+### Exercici 19
+
+Provau que la successió recurrent següent no és convergent:
+
+$$\begin{cases}a_1=3,\\a_{n+1}=\frac12\left(a_n-\frac1{a_n}\right),&n\geq1.\end{cases}$$
+
+::: {.callout-note collapse="true" title="Solució"}
+Calculam els primers termes: $$a_1=3,\qquad a_2=\frac43,\qquad a_3=\frac7{24}.$$
+
+Abans de continuar, comprovam per inducció que la recurrència està definida per a tot $n$. A partir de $n=3$, provam que podem escriure $a_n=p/q$, amb $p$ senar i $q$ parell no nul. És cert per a $a_3=7/24$. Si $a_n=p/q$ amb aquestes propietats, llavors $$a_{n+1}=\frac12\left(\frac pq-\frac qp\right)=\frac{p^2-q^2}{2pq}.$$ El numerador és senar i, per tant, no és zero; el denominador és parell i no és zero. Així, la propietat es manté per inducció i cap terme de la successió no s'anul·la.
+
+Suposem ara, per arribar a una contradicció, que la successió convergeix a un nombre real $L$. Multiplicant la recurrència per $2a_n$, obtenim $$2a_na_{n+1}=a_n^2-1.$$ Com que, si $a_n\to L$, també $a_{n+1}\to L$, podem passar al límit en aquesta igualtat i obtenir $$2L^2=L^2-1\quad\Longrightarrow\quad L^2=-1.$$ Això no té solució per a $L\in\mathbb R$. En conseqüència, la successió no és convergent.
+:::

@@ -1,0 +1,2460 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.5.57">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Tema 1. Successions de nombres reals – 22394 - Matemàtiques II - Càlcul. Llibre de solucions</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./tema2.html" rel="next">
+<link href="./index.html" rel="prev">
+<script src="site_libs/quarto-html/quarto.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./tema1.html">Fulls d’exercicis</a></li><li class="breadcrumb-item"><a href="./tema1.html">Tema 1. Successions de nombres reals</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">22394 - Matemàtiques II - Càlcul. Llibre de solucions</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">22394 - Matemàtiques II - Càlcul. Llibre de solucions</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Fulls d’exercicis</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tema1.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Tema 1. Successions de nombres reals</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tema2.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tema 2. Càlcul diferencial en una variable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tema3.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tema 3. Càlcul integral d’una variable</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tema4.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tema 4. Funcions de diverses variables</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./tema5.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Tema 5. Equacions diferencials ordinàries</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Contingut</h2>
+   
+  <ul>
+  <li><a href="#llista-1.-successions-de-nombres-reals" id="toc-llista-1.-successions-de-nombres-reals" class="nav-link active" data-scroll-target="#llista-1.-successions-de-nombres-reals">Llista 1. Successions de nombres reals</a>
+  <ul class="collapse">
+  <li><a href="#exercici-1" id="toc-exercici-1" class="nav-link" data-scroll-target="#exercici-1">Exercici 1</a></li>
+  <li><a href="#exercici-2" id="toc-exercici-2" class="nav-link" data-scroll-target="#exercici-2">Exercici 2</a></li>
+  <li><a href="#exercici-3" id="toc-exercici-3" class="nav-link" data-scroll-target="#exercici-3">Exercici 3</a></li>
+  <li><a href="#exercici-4" id="toc-exercici-4" class="nav-link" data-scroll-target="#exercici-4">Exercici 4</a></li>
+  <li><a href="#exercici-5" id="toc-exercici-5" class="nav-link" data-scroll-target="#exercici-5">Exercici 5</a></li>
+  <li><a href="#exercici-6" id="toc-exercici-6" class="nav-link" data-scroll-target="#exercici-6">Exercici 6</a></li>
+  <li><a href="#exercici-7" id="toc-exercici-7" class="nav-link" data-scroll-target="#exercici-7">Exercici 7</a></li>
+  <li><a href="#exercici-8" id="toc-exercici-8" class="nav-link" data-scroll-target="#exercici-8">Exercici 8</a></li>
+  <li><a href="#exercici-9" id="toc-exercici-9" class="nav-link" data-scroll-target="#exercici-9">Exercici 9</a></li>
+  <li><a href="#exercici-10" id="toc-exercici-10" class="nav-link" data-scroll-target="#exercici-10">Exercici 10</a></li>
+  <li><a href="#exercici-11" id="toc-exercici-11" class="nav-link" data-scroll-target="#exercici-11">Exercici 11</a></li>
+  <li><a href="#exercici-12" id="toc-exercici-12" class="nav-link" data-scroll-target="#exercici-12">Exercici 12</a></li>
+  <li><a href="#exercici-13" id="toc-exercici-13" class="nav-link" data-scroll-target="#exercici-13">Exercici 13</a></li>
+  <li><a href="#exercici-14" id="toc-exercici-14" class="nav-link" data-scroll-target="#exercici-14">Exercici 14</a></li>
+  <li><a href="#exercici-15" id="toc-exercici-15" class="nav-link" data-scroll-target="#exercici-15">Exercici 15</a></li>
+  <li><a href="#exercici-16" id="toc-exercici-16" class="nav-link" data-scroll-target="#exercici-16">Exercici 16</a></li>
+  <li><a href="#exercici-17" id="toc-exercici-17" class="nav-link" data-scroll-target="#exercici-17">Exercici 17</a></li>
+  <li><a href="#exercici-18" id="toc-exercici-18" class="nav-link" data-scroll-target="#exercici-18">Exercici 18</a></li>
+  <li><a href="#exercici-19" id="toc-exercici-19" class="nav-link" data-scroll-target="#exercici-19">Exercici 19</a></li>
+  </ul></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./tema1.html">Fulls d’exercicis</a></li><li class="breadcrumb-item"><a href="./tema1.html">Tema 1. Successions de nombres reals</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Tema 1. Successions de nombres reals</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="llista-1.-successions-de-nombres-reals" class="level2">
+<h2 class="anchored" data-anchor-id="llista-1.-successions-de-nombres-reals">Llista 1. Successions de nombres reals</h2>
+<section id="exercici-1" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-1">Exercici 1</h3>
+<p>Resoleu les inequacions següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[|5x-3|\geq 4\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-1-contents" aria-controls="callout-1" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-1" class="callout-1-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>L’expressió <span class="math inline">\(|5x-3|\geq4\)</span> equival a <span class="math inline">\(5x-3\leq-4\)</span> o bé <span class="math inline">\(5x-3\geq4\)</span>. Per tant, <span class="math display">\[x\leq-\frac15\quad\text{o}\quad x\geq\frac75,\]</span> i el conjunt solució és <span class="math inline">\((-\infty,-\frac15]\cup[\frac75,+\infty)\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\frac{x^2+3x}{2x+6}\leq1\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-2-contents" aria-controls="callout-2" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-2" class="callout-2-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El denominador s’anul·la en <span class="math inline">\(x=-3\)</span>, que hem d’excloure. Per a <span class="math inline">\(x\neq-3\)</span> podem simplificar: <span class="math display">\[\frac{x^2+3x}{2x+6}=\frac{x(x+3)}{2(x+3)}=\frac{x}{2}.\]</span> Així, <span class="math inline">\(x/2\leq1\)</span> equival a <span class="math inline">\(x\leq2\)</span>. La solució és <span class="math inline">\((-\infty,-3)\cup(-3,2]\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\left|\frac{2-3x}{1+2x}\right|\leq4\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-3-contents" aria-controls="callout-3" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-3" class="callout-3-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Hem d’excloure <span class="math inline">\(x=-\frac12\)</span>. Com que ambdós membres són no negatius, podem elevar al quadrat: <span class="math display">\[\begin{aligned}(2-3x)^2&amp;\leq16(1+2x)^2,\\
+(2-3x-4-8x)(2-3x+4+8x)&amp;\leq0,\\
+(11x+2)(5x+6)&amp;\geq0.
+\end{aligned}\]</span> El producte és no negatiu fora de l’interval comprès entre les arrels. Obtenim <span class="math display">\[(-\infty,-\tfrac65]\cup[-\tfrac2{11},+\infty).\]</span> El punt exclòs <span class="math inline">\(-1/2\)</span> no pertany a aquest conjunt.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[|2x^2-3x-3|&gt;x^2-x+12\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-4-contents" aria-controls="callout-4" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-4" class="callout-4-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El membre dret és sempre positiu, ja que <span class="math inline">\(x^2-x+12=(x-\tfrac12)^2+\tfrac{47}{4}&gt;0\)</span>. La desigualtat equival a considerar <span class="math display">\[2x^2-3x-3&gt;x^2-x+12\quad\text{o}\quad 2x^2-3x-3&lt;-(x^2-x+12).\]</span> La primera dona <span class="math inline">\((x-5)(x+3)&gt;0\)</span>, és a dir, <span class="math inline">\(x&lt;-3\)</span> o <span class="math inline">\(x&gt;5\)</span>. La segona dona <span class="math inline">\(3x^2-4x+9&lt;0\)</span>, impossible perquè el discriminant és negatiu i el coeficient principal és positiu. Així, <span class="math display">\[(-\infty,-3)\cup(5,+\infty).\]</span></p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-2" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-2">Exercici 2</h3>
+<p>Resoleu les inequacions següents i determinau si els conjunts solució estan fitats. Calculau-ne, quan existeixin, el suprem, l’ínfim, el màxim i el mínim.</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[x^3+2x^2-5x-6\leq0\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-5-contents" aria-controls="callout-5" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-5" class="callout-5-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Factoritzam el polinomi: <span class="math display">\[x^3+2x^2-5x-6=(x+3)(x+1)(x-2).\]</span> L’estudi dels signes dona <span class="math inline">\(A=(-\infty,-3]\cup[-1,2]\)</span>. No està fitat inferiorment; està fitat superiorment, amb <span class="math inline">\(\sup A=\max A=2\)</span>. No té ínfim real ni mínim.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\frac1{x-1}+\frac2{2-x}&gt;0\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-6-contents" aria-controls="callout-6" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-6" class="callout-6-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Posant denominador comú, <span class="math display">\[\frac1{x-1}+\frac2{2-x}=\frac{x}{(x-1)(2-x)}.\]</span> Estudiam el signe de la fracció en els intervals <span class="math inline">\((-\infty, 0)\)</span>, <span class="math inline">\((0,1)\)</span>, <span class="math inline">\((1,2)\)</span> i <span class="math inline">\((2,+\infty)\)</span>, i ens dona <span class="math inline">\(A=(-\infty,0)\cup(1,2)\)</span>. No està fitat inferiorment i <span class="math inline">\(\sup A=2\)</span>, però no té màxim. Tampoc té ínfim real ni mínim.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[|2x+4|\leq6\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-7-contents" aria-controls="callout-7" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-7" class="callout-7-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>De <span class="math inline">\(-6\leq2x+4\leq6\)</span> obtenim <span class="math inline">\(-5\leq x\leq1\)</span>. El conjunt <span class="math inline">\(A=[-5,1]\)</span> està fitat: <span class="math inline">\(\inf A=\min A=-5\)</span> i <span class="math inline">\(\sup A=\max A=1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[2|x-7|+x\geq5\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-8-contents" aria-controls="callout-8" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-8" class="callout-8-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">\(x&lt;7\)</span>, l’expressió és <span class="math inline">\(14-x\geq7&gt;5\)</span>. Si <span class="math inline">\(x\geq7\)</span>, és <span class="math inline">\(3x-14\geq7&gt;5\)</span>. Per tant, <span class="math inline">\(A=\mathbb R\)</span>. No està fitat ni superiorment ni inferiorment; no té suprem, ínfim, màxim ni mínim reals.</p>
+</div>
+</div>
+</div>
+<p><strong>e)</strong></p>
+<p><span class="math display">\[\frac{|x-1|}{|x+1|}&lt;2\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-9-contents" aria-controls="callout-9" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-9" class="callout-9-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Excloem <span class="math inline">\(x=-1\)</span>. Podem elevar al quadrat: <span class="math display">\[ (x-1)^2&lt;4(x+1)^2\ \Longleftrightarrow\ 3(x+3)(x+\tfrac13)&gt;0.\]</span> Així, <span class="math inline">\(A=(-\infty,-3)\cup(-\tfrac13,+\infty)\)</span>. No està fitat ni superiorment ni inferiorment i no té cap dels quatre extrems reals demanats.</p>
+</div>
+</div>
+</div>
+<p><strong>f)</strong></p>
+<p><span class="math display">\[|x^2-x+1|&gt;1\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-10-contents" aria-controls="callout-10" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-10" class="callout-10-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que <span class="math inline">\(x^2-x+1=(x-\frac12)^2+\frac34&gt;0\)</span>, basta imposar <span class="math inline">\(x^2-x+1&gt;1\)</span>. Això equival a <span class="math inline">\(x(x-1)&gt;0\)</span> i, per tant, <span class="math inline">\(A=(-\infty,0)\cup(1,+\infty)\)</span>. El conjunt no està fitat i no té suprem, ínfim, màxim ni mínim reals.</p>
+</div>
+</div>
+</div>
+<p><strong>g)</strong></p>
+<p><span class="math display">\[\frac{(x-3)(x-1)}{|x+1|(x^2+9)}&lt;0\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-11-contents" aria-controls="callout-11" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-11" class="callout-11-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El denominador és positiu per a <span class="math inline">\(x\neq-1\)</span>. El quocient és negatiu exactament quan <span class="math inline">\((x-3)(x-1)&lt;0\)</span>, és a dir, <span class="math inline">\(A=(1,3)\)</span>. Està fitat, amb <span class="math inline">\(\inf A=1\)</span> i <span class="math inline">\(\sup A=3\)</span>, però no té ni mínim ni màxim.</p>
+</div>
+</div>
+</div>
+<p><strong>h)</strong></p>
+<p><span class="math display">\[|2x^2-3x-3|&lt;x^2-x+12\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-12-contents" aria-controls="callout-12" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-12" class="callout-12-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que el membre dret és positiu, imposam les dues desigualtats <span class="math display">\[-(x^2-x+12)&lt;2x^2-3x-3&lt;x^2-x+12.\]</span> La primera és equivalent a <span class="math inline">\(3x^2-4x+9&gt;0\)</span>, sempre certa; la segona equival a <span class="math inline">\((x-5)(x+3)&lt;0\)</span>. Per tant <span class="math inline">\(A=(-3,5)\)</span>. Està fitat, <span class="math inline">\(\inf A=-3\)</span> i <span class="math inline">\(\sup A=5\)</span>, sense mínim ni màxim.</p>
+</div>
+</div>
+</div>
+<p><strong>i)</strong></p>
+<p><span class="math display">\[|x|+|x+2|&lt;4\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-13-contents" aria-controls="callout-13" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-13" class="callout-13-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Separam els casos <span class="math inline">\(x&lt;-2\)</span>, <span class="math inline">\(-2\leq x&lt;0\)</span> i <span class="math inline">\(x\geq0\)</span>. Obtenim, respectivament, <span class="math inline">\(-2x-2&lt;4\)</span>, <span class="math inline">\(2&lt;4\)</span> i <span class="math inline">\(2x+2&lt;4\)</span>. Reunint els tres casos, <span class="math display">\[A=(-3,1).\]</span> Així, <span class="math inline">\(\inf A=-3\)</span>, <span class="math inline">\(\sup A=1\)</span>, i no existeixen ni mínim ni màxim.</p>
+</div>
+</div>
+</div>
+<p><strong>j)</strong></p>
+<p><span class="math display">\[\left|\frac4{3x}-\frac5{2x}\right|&gt;5\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-14-contents" aria-controls="callout-14" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-14" class="callout-14-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(x\neq0\)</span>, <span class="math display">\[\left|\frac4{3x}-\frac5{2x}\right|=\frac7{6|x|}&gt;5
+\quad\Longleftrightarrow\quad 0&lt;|x|&lt;\frac7{30}.\]</span> Per tant, <span class="math inline">\(A=(-\tfrac7{30},0)\cup(0,\tfrac7{30})\)</span>. Està fitat, amb <span class="math inline">\(\inf A=-\frac7{30}\)</span> i <span class="math inline">\(\sup A=\frac7{30}\)</span>, però cap dels dos valors pertany a <span class="math inline">\(A\)</span>, i no té mínim ni màxim.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-3" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-3">Exercici 3</h3>
+<p>Calculau, quan existeixin, el suprem, l’ínfim, el màxim i el mínim dels conjunts següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[A=\{r\in\mathbb Q:2r^3-1&lt;15\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-15-contents" aria-controls="callout-15" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-15" class="callout-15-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que la funció cúbica és estrictament creixent, <span class="math inline">\(2r^3-1&lt;15\)</span> equival a <span class="math inline">\(r&lt;2\)</span>. Així, <span class="math inline">\(A=\mathbb Q\cap(-\infty,2)\)</span>, amb <span class="math inline">\(\sup A=2\)</span> i sense màxim. No està fitat inferiorment, i no té ínfim real ni mínim.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[B=\{x\in\mathbb R\setminus\mathbb Q:x^2+x\leq12\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-16-contents" aria-controls="callout-16" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-16" class="callout-16-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Factoritzant, <span class="math inline">\((x+4)(x-3)\leq0\)</span> dona <span class="math inline">\(-4\leq x\leq3\)</span>. Per tant, <span class="math inline">\(B=([-4,3]\setminus\mathbb Q)\)</span>. Els irracionals s’apropen tant com vulguem a tots dos extrems, de manera que <span class="math inline">\(\inf B=-4\)</span> i <span class="math inline">\(\sup B=3\)</span>. Com que els dos extrems són racionals, no pertanyen al conjunt: no hi ha mínim ni màxim.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[C=\left\{x\in\mathbb R:\frac1{2x+1}&gt;\frac12\right\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-17-contents" aria-controls="callout-17" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-17" class="callout-17-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El membre dret és positiu; per tant, necessàriament <span class="math inline">\(2x+1&gt;0\)</span>. Multiplicant per aquest denominador positiu, <span class="math inline">\(2&gt;2x+1\)</span>, d’on <span class="math inline">\(x&lt;\frac12\)</span>. Així, <span class="math inline">\(C=(-\frac12,\frac12)\)</span>, <span class="math inline">\(\inf C=-\frac12\)</span>, <span class="math inline">\(\sup C=\frac12\)</span>, sense mínim ni màxim.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[D=\left\{\frac1n+(-1)^n:n\in\mathbb Z^+\right\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-18-contents" aria-controls="callout-18" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-18" class="callout-18-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">\(n\)</span> és parell, els elements són <span class="math inline">\(1+1/n\)</span>; el més gran correspon a <span class="math inline">\(n=2\)</span> i val <span class="math inline">\(3/2\)</span>. Si <span class="math inline">\(n\)</span> és senar, són <span class="math inline">\(-1+1/n\)</span>, que s’apropen a <span class="math inline">\(-1\)</span> quan <span class="math inline">\(n\)</span> creix, sense arribar-hi. Per tant, <span class="math inline">\(\sup D=\max D=3/2\)</span> i <span class="math inline">\(\inf D=-1\)</span>, però no existeix el mínim.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-4" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-4">Exercici 4</h3>
+<p>Calculau el terme general de les successions següents, començant per <span class="math inline">\(n=1\)</span>:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\{6,1,-4,-9,\ldots\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-19-contents" aria-controls="callout-19" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-19" class="callout-19-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>És una progressió aritmètica de diferència <span class="math inline">\(-5\)</span>. Per tant, <span class="math inline">\(a_n=6-5(n-1)=11-5n\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\left\{\frac23,-\frac29,\frac2{27},\ldots\right\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-20-contents" aria-controls="callout-20" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-20" class="callout-20-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Cada terme es multiplica per <span class="math inline">\(-1/3\)</span>: <span class="math inline">\(a_n=\frac23\left(-\frac13\right)^{n-1}\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\left\{3,\frac12,-9,\frac14,27,\ldots\right\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-21-contents" aria-controls="callout-21" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-21" class="callout-21-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Les posicions senars segueixen una progressió geomètrica de raó <span class="math inline">\(-3\)</span>, mentre que a les posicions parelles obtenim <span class="math inline">\(1/n\)</span>. Per tant, <span class="math display">\[a_n=\begin{cases}3(-3)^{(n-1)/2},&amp;n\text{ senar},\\\frac1n,&amp;n\text{ parell}.\end{cases}\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[\{5\cdot1,11\cdot3,17\cdot5,23\cdot7,\ldots\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-22-contents" aria-controls="callout-22" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-22" class="callout-22-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Els primers factors són <span class="math inline">\(6n-1\)</span> i els segons <span class="math inline">\(2n-1\)</span>. Així, <span class="math inline">\(a_n=(6n-1)(2n-1)\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>e)</strong></p>
+<p><span class="math display">\[\left\{1,\frac12,\frac13,\frac23,\frac15,\frac34,\frac17,\frac45,\ldots\right\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-23-contents" aria-controls="callout-23" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-23" class="callout-23-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Distingim les posicions senars de les parelles: <span class="math display">\[a_{2k-1}=\frac1{2k-1},\qquad a_{2k}=\frac{k}{k+1},\qquad k\geq1.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>f)</strong></p>
+<p><span class="math display">\[\left\{\frac23,\frac58,\frac{10}{13},\frac{17}{18},\frac{26}{23},\ldots\right\}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-24-contents" aria-controls="callout-24" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-24" class="callout-24-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Els numeradors són <span class="math inline">\(n^2+1\)</span> i els denominadors <span class="math inline">\(5n-2\)</span>. Per tant, <span class="math inline">\(a_n=\frac{n^2+1}{5n-2}\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-5" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-5">Exercici 5</h3>
+<p>Estudiau la convergència de les successions següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[a_n=\frac{2n}{7n+3}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-25-contents" aria-controls="callout-25" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-25" class="callout-25-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Dividint el numerador i el denominador per <span class="math inline">\(n\)</span>, <span class="math display">\[\lim_{n\to\infty}a_n=\lim_{n\to\infty}\frac2{7+3/n}=\frac27.\]</span> És convergent.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[a_n=\frac{n^2-1}{2}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-26-contents" aria-controls="callout-26" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-26" class="callout-26-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El terme principal és <span class="math inline">\(n^2/2\)</span>, que tendeix a <span class="math inline">\(+\infty\)</span>. Per tant, <span class="math inline">\(a_n\to+\infty\)</span> i la successió no és convergent en <span class="math inline">\(\mathbb R\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[a_n=\frac{(-1)^n(3n+2)}{n+3}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-27-contents" aria-controls="callout-27" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-27" class="callout-27-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El quocient <span class="math inline">\((3n+2)/(n+3)\)</span> tendeix a <span class="math inline">\(3\)</span>. En canvi, la subsuccessió de termes parells tendeix a <span class="math inline">\(3\)</span> i la dels senars a <span class="math inline">\(-3\)</span>. Com que tenen límits diferents, la successió no convergeix.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[a_n=\frac14+\frac1{4^2}+\cdots+\frac1{4^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-28-contents" aria-controls="callout-28" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-28" class="callout-28-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>És la suma d’una progressió geomètrica: <span class="math display">\[a_n=\frac{\frac14(1-(\frac14)^n)}{1-\frac14}=\frac13(1-4^{-n}).\]</span> Com que <span class="math inline">\(4^{-n}\to0\)</span>, és convergent i el seu límit és <span class="math inline">\(1/3\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-6" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-6">Exercici 6</h3>
+<p>Calculau el límit següent segons els valors del paràmetre <span class="math inline">\(\lambda\in\mathbb R\)</span>:</p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\sqrt{n^2+n-1}-\lambda n\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-29-contents" aria-controls="callout-29" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-29" class="callout-29-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Separant la part principal, escrivim <span class="math display">\[\sqrt{n^2+n-1}-\lambda n=(1-\lambda)n+\left(\sqrt{n^2+n-1}-n\right).\]</span> Racionalitzant el segon sumand, <span class="math display">\[\sqrt{n^2+n-1}-n=\frac{n-1}{\sqrt{n^2+n-1}+n}
+=\frac{1-1/n}{\sqrt{1+1/n-1/n^2}+1}\longrightarrow\frac12.\]</span> Per tant, <span class="math display">\[\lim_{n\to\infty}(\sqrt{n^2+n-1}-\lambda n)=
+\begin{cases}+\infty,&amp;\lambda&lt;1,\\\frac12,&amp;\lambda=1,\\-\infty,&amp;\lambda&gt;1.\end{cases}\]</span></p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-7" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-7">Exercici 7</h3>
+<p>Determinau el valor de <span class="math inline">\(\lambda\in\mathbb R\)</span> perquè es compleixi el límit següent:</p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac{n+\lambda}{n-\lambda}\right)^n=4\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-30-contents" aria-controls="callout-30" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-30" class="callout-30-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(n\)</span> prou gran, el quocient és positiu i el podem escriure com <span class="math display">\[\left(1+\frac{2\lambda}{n-\lambda}\right)^n.\]</span> Aplicam el límit de la forma <span class="math inline">\((1+t_n)^{1/t_n}\to\mathrm e\)</span> amb <span class="math inline">\(t_n=2\lambda/(n-\lambda)\)</span>. Quan <span class="math inline">\(\lambda\neq0\)</span>, <span class="math display">\[\left(1+t_n\right)^n=\left[(1+t_n)^{1/t_n}\right]^{nt_n}\longrightarrow\mathrm e^{2\lambda},\]</span> perquè <span class="math inline">\(nt_n\to2\lambda\)</span>. Si <span class="math inline">\(\lambda=0\)</span>, l’expressió val sempre <span class="math inline">\(1\)</span> i s’obté el mateix resultat. Imposant <span class="math inline">\(\mathrm e^{2\lambda}=4\)</span>, resulta <span class="math inline">\(\lambda=\ln2\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-8" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-8">Exercici 8</h3>
+<p>Sabent que <span class="math inline">\(a,b\in\mathbb R\)</span> satisfan <span class="math inline">\(|a|&lt;1\)</span> i <span class="math inline">\(|b|&lt;1\)</span>, calculau:</p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{1+a+a^2+\cdots+a^n}{1+b+b^2+\cdots+b^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-31-contents" aria-controls="callout-31" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-31" class="callout-31-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>La fórmula de la suma geomètrica dona <span class="math display">\[1+a+\cdots+a^n=\frac{1-a^{n+1}}{1-a},\qquad
+1+b+\cdots+b^n=\frac{1-b^{n+1}}{1-b}.\]</span> Com que <span class="math inline">\(|a|&lt;1\)</span> i <span class="math inline">\(|b|&lt;1\)</span>, tenim <span class="math inline">\(a^{n+1}\to0\)</span> i <span class="math inline">\(b^{n+1}\to0\)</span>. El límit demanat és <span class="math display">\[\frac{1-b}{1-a}.\]</span></p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-9" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-9">Exercici 9</h3>
+<p>Sabent que <span class="math inline">\(a_n\to a\)</span>, amb <span class="math inline">\(a\in\mathbb R\setminus\{0\}\)</span>, calculau:</p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\ln n}{\frac{a_1}{1}+\frac{a_2}{2}+\cdots+\frac{a_n}{n}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-32-contents" aria-controls="callout-32" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-32" class="callout-32-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Consideram primer el quocient invers. Definim <span class="math inline">\(A_n=\sum_{k=1}^n a_k/k\)</span> i <span class="math inline">\(B_n=\ln n\)</span>. La successió <span class="math inline">\(B_n\)</span> és positiva per a <span class="math inline">\(n\geq2\)</span>, estrictament creixent i tendeix a <span class="math inline">\(+\infty\)</span>, com exigeix el criteri de Stolz. Aleshores, <span class="math display">\[\frac{A_{n+1}-A_n}{B_{n+1}-B_n}
+=\frac{a_{n+1}/(n+1)}{\ln(n+1)-\ln n}
+=\frac{a_{n+1}}{(n+1)\ln(1+1/n)}\longrightarrow a,\]</span> perquè <span class="math inline">\((1+1/n)^n\to\mathrm e\)</span> i, prenent logaritmes, <span class="math inline">\(n\ln(1+1/n)\to1\)</span>. Per Stolz, <span class="math inline">\(A_n/\ln n\to a\)</span>. Com que <span class="math inline">\(a\neq0\)</span>, podem invertir i concloure que el límit demanat és <span class="math inline">\(1/a\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-10" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-10">Exercici 10</h3>
+<p>Utilitzau el criteri de Stolz per provar les propietats següents:</p>
+<p><strong>a)</strong></p>
+<p>Si <span class="math inline">\(\lim_{n\to\infty}a_n=a\)</span>, aleshores <span class="math display">\[\lim_{n\to\infty}\frac{a_1+a_2+\cdots+a_n}{n}=a.\]</span> (Criteri de la mitjana aritmètica.)</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-33-contents" aria-controls="callout-33" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-33" class="callout-33-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Posam <span class="math inline">\(A_n=a_1+\cdots+a_n\)</span> i <span class="math inline">\(B_n=n\)</span>. El denominador és positiu, estrictament creixent i tendeix a <span class="math inline">\(+\infty\)</span>. Com que <span class="math display">\[\frac{A_{n+1}-A_n}{B_{n+1}-B_n}=a_{n+1}\longrightarrow a,\]</span> el criteri de Stolz assegura que <span class="math inline">\(A_n/B_n\to a\)</span>, com volíem provar.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p>Si <span class="math inline">\(a_n&gt;0\)</span> per a tot <span class="math inline">\(n\)</span> i <span class="math inline">\(\lim_{n\to\infty}a_n=a\)</span>, aleshores <span class="math display">\[\lim_{n\to\infty}\sqrt[n]{a_1a_2\cdots a_n}=a.\]</span> (Criteri de la mitjana geomètrica.)</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-34-contents" aria-controls="callout-34" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-34" class="callout-34-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">\(a&gt;0\)</span>, aplicam logaritmes i consideram <span class="math inline">\(A_n=\ln a_1+\cdots+\ln a_n\)</span> i <span class="math inline">\(B_n=n\)</span>. Per Stolz, <span class="math display">\[\lim_{n\to\infty}\frac{A_n}{n}
+=\lim_{n\to\infty}\ln a_{n+1}=\ln a.\]</span> Prenent exponencials, <span class="math display">\[\sqrt[n]{a_1\cdots a_n}=\exp\left(\frac{A_n}{n}\right)\longrightarrow a.\]</span> Si <span class="math inline">\(a=0\)</span>, fixam <span class="math inline">\(\varepsilon&gt;0\)</span>. Per a algun <span class="math inline">\(N\)</span>, <span class="math inline">\(0&lt;a_k&lt;\varepsilon\)</span> si <span class="math inline">\(k\geq N\)</span>. Escrivint <span class="math inline">\(C=a_1\cdots a_{N-1}&gt;0\)</span>, per a <span class="math inline">\(n\geq N\)</span> tenim <span class="math display">\[0&lt;\sqrt[n]{a_1\cdots a_n}\leq C^{1/n}\varepsilon^{(n-N+1)/n}\longrightarrow\varepsilon.\]</span> Per tant, existeix <span class="math inline">\(N'\geq N\)</span> tal que <span class="math inline">\(0&lt;\sqrt[n]{a_1\cdots a_n}&lt;2\varepsilon\)</span> per a tot <span class="math inline">\(n\geq N'\)</span>. Com que <span class="math inline">\(\varepsilon&gt;0\)</span> és arbitrari, el límit és <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-11" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-11">Exercici 11</h3>
+<p>Calculau els límits següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\sqrt n}{\sqrt{n+\sqrt{n+\sqrt n}}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-35-contents" aria-controls="callout-35" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-35" class="callout-35-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Traient <span class="math inline">\(\sqrt n\)</span> del denominador, <span class="math display">\[\frac{\sqrt n}{\sqrt{n+\sqrt{n+\sqrt n}}}
+=\frac1{\sqrt{1+\frac{\sqrt{n+\sqrt n}}{n}}}.\]</span> Ara <span class="math inline">\(\frac{\sqrt{n+\sqrt n}}n=\frac{\sqrt{1+n^{-1/2}}}{\sqrt n}\to0\)</span>, i el límit és <span class="math inline">\(1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac{n^3}{2n^2-n}-\frac{n^2}{2n+1}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-36-contents" aria-controls="callout-36" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-36" class="callout-36-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Posam denominador comú i simplificam: <span class="math display">\[\frac{n^3}{n(2n-1)}-\frac{n^2}{2n+1}
+=\frac{n^2(2n+1)-n^2(2n-1)}{(2n-1)(2n+1)}
+=\frac{2n^2}{4n^2-1}\longrightarrow\frac12.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}n\left(\frac{1+(-1)^n}{3}\right)^n\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-37-contents" aria-controls="callout-37" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-37" class="callout-37-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">\(n\)</span> és senar, l’expressió és <span class="math inline">\(0\)</span>. Si <span class="math inline">\(n\)</span> és parell, val <span class="math inline">\(n(2/3)^n\)</span>, que tendeix a <span class="math inline">\(0\)</span> perquè la potència geomètrica domina el factor <span class="math inline">\(n\)</span> (per exemple, aplicant el criteri de la successió decreixent en el límit). Per tant, les dues subsuccessions tendeixen a <span class="math inline">\(0\)</span> i el límit és <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(3(-1.8)^n-5\cdot1.5^n\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-38-contents" aria-controls="callout-38" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-38" class="callout-38-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Traient factor <span class="math inline">\(1.8^n\)</span>, <span class="math display">\[1.8^n\left(3(-1)^n-5(5/6)^n\right).\]</span> El terme entre parèntesis tendeix a <span class="math inline">\(3\)</span> pels índexs parells i a <span class="math inline">\(-3\)</span> pels senars. Per tant, les subsuccessions parella i senar tendeixen, respectivament, a <span class="math inline">\(+\infty\)</span> i <span class="math inline">\(-\infty\)</span>. El límit no existeix.</p>
+</div>
+</div>
+</div>
+<p><strong>e)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\sqrt{n^2+5}-\sqrt{2n^2}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-39-contents" aria-controls="callout-39" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-39" class="callout-39-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que <span class="math inline">\(n&gt;0\)</span>, <span class="math display">\[\sqrt{n^2+5}-\sqrt{2n^2}
+=n\left(\sqrt{1+5/n^2}-\sqrt2\right).\]</span> El factor entre parèntesis tendeix a <span class="math inline">\(1-\sqrt2&lt;0\)</span>, de manera que el límit és <span class="math inline">\(-\infty\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>f)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{(-4)^n+2^{n+1}}{3^n+(-4)^{n+1}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-40-contents" aria-controls="callout-40" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-40" class="callout-40-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Dividim per <span class="math inline">\((-4)^n\)</span>: <span class="math display">\[\frac{1+2(-1/2)^n}{(-3/4)^n-4}\longrightarrow-\frac14.\]</span> Hem emprat que les potències de base de valor absolut menor que <span class="math inline">\(1\)</span> tendeixen a <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>g)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}(n^2+1)^{1/n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-41-contents" aria-controls="callout-41" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-41" class="callout-41-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Escrivim <span class="math inline">\(a_n=(n^2+1)^{1/n}&gt;0\)</span>. Aleshores <span class="math display">\[\ln a_n=\frac{\ln(n^2+1)}n
+=\frac{2\ln n+\ln(1+1/n^2)}n\longrightarrow0,\]</span> perquè <span class="math inline">\(\ln n/n\to0\)</span>. En conseqüència, <span class="math inline">\(a_n\to\mathrm e^0=1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>h)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{2(n+1)5^{n+1}}{8n5^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-42-contents" aria-controls="callout-42" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-42" class="callout-42-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Simplificant la potència, <span class="math display">\[\frac{2(n+1)5^{n+1}}{8n5^n}=\frac54\frac{n+1}{n}\longrightarrow\frac54.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>i)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\sqrt[n]{\frac{7n^2+2}{3n^2+n+1}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-43-contents" aria-controls="callout-43" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-43" class="callout-43-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El quocient dins l’arrel tendeix a <span class="math inline">\(7/3&gt;0\)</span>. Per tant, a partir d’un cert terme queda comprès entre dues constants positives, les arrels <span class="math inline">\(n\)</span>-èsimes de les quals tendeixen a <span class="math inline">\(1\)</span>. Pel criteri del sandvitx, el límit és <span class="math inline">\(1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>j)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\sqrt{\frac{n+1}{n}}\right)^{\frac1{\sqrt{n+1}-\sqrt n}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-44-contents" aria-controls="callout-44" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-44" class="callout-44-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>L’expressió és positiva. Si <span class="math inline">\(a_n\)</span> és aquesta potència, racionalitzam l’exponent i prenem logaritmes: <span class="math display">\[\begin{aligned}
+\ln a_n&amp;=\frac{\frac12\ln(1+1/n)}{\sqrt{n+1}-\sqrt n}\\
+&amp;=\frac{\sqrt{n+1}+\sqrt n}{2}\ln(1+1/n).
+\end{aligned}\]</span> Reescrivim aquesta expressió com <span class="math inline">\(\frac{\sqrt{n+1}+\sqrt n}{2n}\,[n\ln(1+1/n)]\)</span>. El primer factor tendeix a <span class="math inline">\(0\)</span> i el segon a <span class="math inline">\(1\)</span> per la definició del nombre <span class="math inline">\(\mathrm e\)</span>. Així, <span class="math inline">\(\ln a_n\to0\)</span> i <span class="math inline">\(a_n\to1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>k)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\sqrt2\cdot\sqrt[4]{2}\cdot\sqrt[8]{2}\cdots\sqrt[2^n]{2}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-45-contents" aria-controls="callout-45" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-45" class="callout-45-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Convertim el producte en una potència de <span class="math inline">\(2\)</span>: <span class="math display">\[2^{\frac12+\frac14+\cdots+\frac1{2^n}}
+=2^{1-2^{-n}}\longrightarrow2.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>l)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac{n}{n^2+1}+\frac{n}{n^2+2}+\cdots+\frac{n}{n^2+n}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-46-contents" aria-controls="callout-46" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-46" class="callout-46-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Tots els <span class="math inline">\(n\)</span> sumands estan compresos entre <span class="math inline">\(n/(n^2+n)\)</span> i <span class="math inline">\(n/(n^2+1)\)</span>. Per tant, <span class="math display">\[\frac{n^2}{n^2+n}\leq\sum_{k=1}^n\frac{n}{n^2+k}\leq\frac{n^2}{n^2+1}.\]</span> Els dos extrems tendeixen a <span class="math inline">\(1\)</span>. Pel criteri del sandvitx, el límit és <span class="math inline">\(1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>m)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(n^3-n^2\ln(3^n)+3^{-n}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-47-contents" aria-controls="callout-47" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-47" class="callout-47-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que <span class="math inline">\(\ln(3^n)=n\ln3\)</span>, tenim <span class="math display">\[n^3-n^2\ln(3^n)+3^{-n}=n^3(1-\ln3)+3^{-n}.\]</span> Com que <span class="math inline">\(\ln3&gt;1\)</span>, el coeficient <span class="math inline">\(1-\ln3\)</span> és negatiu i el límit és <span class="math inline">\(-\infty\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>n)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{3^n n-5n^2}{2n(-2)^n+8n^3}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-48-contents" aria-controls="callout-48" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-48" class="callout-48-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Dividint el numerador i el denominador per <span class="math inline">\(n(-2)^n\)</span>, <span class="math display">\[\frac{(-3/2)^n-5n/(-2)^n}{2+8n^2/(-2)^n}.\]</span> Els termes amb <span class="math inline">\(n/(-2)^n\)</span> i <span class="math inline">\(n^2/(-2)^n\)</span> tendeixen a <span class="math inline">\(0\)</span>, mentre que <span class="math inline">\((-3/2)^n\)</span> té mòdul creixent i alterna de signe. El quocient tendeix a <span class="math inline">\(+\infty\)</span> pels índexs parells i a <span class="math inline">\(-\infty\)</span> pels senars. No existeix el límit.</p>
+</div>
+</div>
+</div>
+<p><strong>o)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{1^2+2^2+3^2+\cdots+n^2}{n^3}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-49-contents" aria-controls="callout-49" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-49" class="callout-49-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Empram la identitat de la suma dels quadrats, que també es prova per inducció en l’exercici 15: <span class="math display">\[\frac{1^2+\cdots+n^2}{n^3}
+=\frac{n(n+1)(2n+1)}{6n^3}
+=\frac{(1+1/n)(2+1/n)}6\longrightarrow\frac13.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>p)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{2^n}{n!}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-50-contents" aria-controls="callout-50" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-50" class="callout-50-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Definim <span class="math inline">\(a_n=2^n/n!&gt;0\)</span>. El quocient de termes consecutius satisfà <span class="math display">\[\frac{a_{n+1}}{a_n}=\frac2{n+1}\longrightarrow0&lt;1.\]</span> Pel criteri de la successió decreixent en el límit, <span class="math inline">\(a_n\to0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>q)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac12+\frac16+\frac1{12}+\cdots+\frac1{n(n+1)}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-51-contents" aria-controls="callout-51" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-51" class="callout-51-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Descomponem en fraccions simples: <span class="math display">\[\frac1{k(k+1)}=\frac1k-\frac1{k+1}.\]</span> La suma és telescòpica, <span class="math display">\[\sum_{k=1}^n\frac1{k(k+1)}=1-\frac1{n+1}\longrightarrow1.\]</span></p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-12" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-12">Exercici 12</h3>
+<p>Calculau els límits següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{n^2\sqrt n}{1+2\sqrt2+3\sqrt3+\cdots+n\sqrt n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-52-contents" aria-controls="callout-52" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-52" class="callout-52-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Aplicam Stolz al quocient invers, amb <span class="math inline">\(A_n=\sum_{k=1}^n k\sqrt k\)</span> i <span class="math inline">\(B_n=n^2\sqrt n\)</span>. El denominador <span class="math inline">\(B_n\)</span> és positiu, estrictament creixent i tendeix a <span class="math inline">\(+\infty\)</span>. Posant <span class="math inline">\(s=\sqrt n\)</span> i <span class="math inline">\(t=\sqrt{n+1}\)</span>, obtenim <span class="math display">\[\frac{A_{n+1}-A_n}{B_{n+1}-B_n}
+=\frac{t^3}{t^5-s^5}
+=\frac{t^3(t+s)}{t^4+t^3s+t^2s^2+ts^3+s^4}\longrightarrow\frac25,\]</span> perquè <span class="math inline">\(t^2-s^2=1\)</span> i <span class="math inline">\(s/t\to1\)</span>. Per Stolz, <span class="math inline">\(A_n/B_n\to2/5\)</span>. Invertint, el límit demanat és <span class="math inline">\(5/2\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{(-5)^{n+1}+4^{n+1}}{3^n+(-2)^{n+1}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-53-contents" aria-controls="callout-53" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-53" class="callout-53-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Traiem factors de les potències de valor absolut més gran. Podem escriure <span class="math display">\[\frac{(-5)^{n+1}[1+(-4/5)^{n+1}]}{3^n[1-2(-2/3)^n]}.\]</span> El factor entre claudàtors de cada membre tendeix a <span class="math inline">\(1\)</span>, però <span class="math inline">\((-5)^{n+1}/3^n\)</span> alterna de signe i té mòdul creixent. La successió no té límit: pels <span class="math inline">\(n\)</span> parells tendeix a <span class="math inline">\(-\infty\)</span> i pels <span class="math inline">\(n\)</span> senars a <span class="math inline">\(+\infty\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{n3^n(\sqrt{n+1}-\sqrt n)}{3^n\sqrt{n+1}+2^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-54-contents" aria-controls="callout-54" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-54" class="callout-54-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Dividim per <span class="math inline">\(3^n\)</span> i racionalitzam: <span class="math display">\[\frac{n(\sqrt{n+1}-\sqrt n)}{\sqrt{n+1}+(2/3)^n}
+=\frac{n}{(\sqrt{n+1}+\sqrt n)(\sqrt{n+1}+(2/3)^n)}.\]</span> Dividint els dos factors del denominador per <span class="math inline">\(\sqrt n\)</span>, obtenim el límit <span class="math display">\[\frac1{(\sqrt{1+1/n}+1)(\sqrt{1+1/n}+(2/3)^n/\sqrt n)}\longrightarrow\frac12.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{n+\sin(5n!)}{5n+3}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-55-contents" aria-controls="callout-55" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-55" class="callout-55-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que <span class="math inline">\(-1\leq\sin(5n!)\leq1\)</span>, <span class="math display">\[\frac{n-1}{5n+3}\leq\frac{n+\sin(5n!)}{5n+3}\leq\frac{n+1}{5n+3}.\]</span> Ambdós extrems tendeixen a <span class="math inline">\(1/5\)</span>. Pel criteri del sandvitx, el límit és <span class="math inline">\(1/5\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>e)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{2^3+\frac{3^4}{2^3}+\frac{4^5}{3^4}+\cdots+\frac{n^{n+1}}{(n-1)^n}}{n^2}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-56-contents" aria-controls="callout-56" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-56" class="callout-56-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Sigui <span class="math inline">\(A_n=\sum_{k=2}^n\frac{k^{k+1}}{(k-1)^k}\)</span> i <span class="math inline">\(B_n=n^2\)</span>. El denominador és positiu, estrictament creixent i tendeix a <span class="math inline">\(+\infty\)</span>. Per Stolz, <span class="math display">\[\begin{aligned}
+\lim_{n\to\infty}\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+&amp;=\lim_{n\to\infty}\frac{n^{n+1}}{(n-1)^n(2n-1)}\\
+&amp;=\lim_{n\to\infty}\frac{n}{2n-1}\left(1+\frac1{n-1}\right)^n=\frac{\mathrm e}{2}.
+\end{aligned}\]</span> Per tant, aquest és també el límit del quocient original.</p>
+</div>
+</div>
+</div>
+<p><strong>f)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(1+\ln\left(\frac{n^2-6n+1}{n^2-n-7}\right)\right)^{3n+6}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-57-contents" aria-controls="callout-57" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-57" class="callout-57-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>La fracció del logaritme tendeix a <span class="math inline">\(1\)</span> i podem reescriure-la com <span class="math display">\[\frac{n^2-6n+1}{n^2-n-7}=1+\frac{-5n+8}{n^2-n-7}.\]</span> Posam <span class="math inline">\(t_n=\frac{-5n+8}{n^2-n-7}\)</span>, <span class="math inline">\(r_n=1+t_n\)</span> i <span class="math inline">\(u_n=\ln r_n\)</span>. Tenim <span class="math inline">\(t_n\to0\)</span>, <span class="math inline">\(nt_n\to-5\)</span> i <span class="math inline">\(u_n\to0\)</span>. Pel límit exponencial estudiat a classe, <span class="math display">\[r_n^n=(1+t_n)^n\longrightarrow\mathrm e^{-5}.\]</span> Prenent logaritmes, <span class="math inline">\(n\ln r_n\to-5\)</span>. Com que <span class="math inline">\(u_n=\ln r_n\)</span>, deduïm que <span class="math inline">\((3n+6)u_n\to-15\)</span>. Aplicam ara el límit de la forma <span class="math inline">\((1+u_n)^{1/u_n}\to\mathrm e\)</span>: <span class="math display">\[ (1+u_n)^{3n+6}\longrightarrow\mathrm e^{-15}. \]</span></p>
+</div>
+</div>
+</div>
+<p><strong>g)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\ln\left(\frac25\right)^2+\ln\left(\frac36\right)^3+\cdots+\ln\left(\frac n{n+3}\right)^n}{\sqrt{n^2-1}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-58-contents" aria-controls="callout-58" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-58" class="callout-58-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>L’escriptura de l’enunciat pot donar lloc a dues interpretacions. Si les potències corresponen als arguments dels logaritmes, és a dir, si el sumand general és <span class="math display">\[\ln\left[\left(\frac{k}{k+3}\right)^k\right]=k\ln\left(\frac{k}{k+3}\right),\]</span> consideram <span class="math inline">\(A_n=\sum_{k=2}^n k\ln\left(\frac{k}{k+3}\right)\)</span>. Aplicam Stolz a <span class="math inline">\(A_n/n\)</span>, perquè <span class="math inline">\(n\)</span> és positiu, estrictament creixent i tendeix a <span class="math inline">\(+\infty\)</span>: <span class="math display">\[A_n-A_{n-1}=n\ln\left(1-\frac3{n+3}\right)\longrightarrow-3,\]</span> ja que <span class="math inline">\(\left(1-\frac3{n+3}\right)^n\to\mathrm e^{-3}\)</span> pel límit exponencial, i podem prendre logaritmes. Per Stolz, <span class="math inline">\(A_n/n\to-3\)</span>. Com que <span class="math inline">\(n/\sqrt{n^2-1}\to1\)</span>, el límit demanat és <span class="math inline">\(-3\)</span>.</p>
+<p>Si, en canvi, les potències afecten el valor del logaritme, el sumand és <span class="math inline">\(\left[\ln\left(\frac{k}{k+3}\right)\right]^k\)</span>. Per a <span class="math inline">\(k\geq2\)</span> tenim <span class="math inline">\(\left|\ln\left(\frac{k}{k+3}\right)\right|\leq\ln(5/2)&lt;1\)</span>. Per tant, els valors absoluts de les sumes parcials estan fitats per una suma geomètrica convergent, mentre que <span class="math inline">\(\sqrt{n^2-1}\to+\infty\)</span>. Amb aquesta interpretació, el límit seria <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>h)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\sqrt[n]{5^n+3^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-59-contents" aria-controls="callout-59" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-59" class="callout-59-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Traiem <span class="math inline">\(5^n\)</span> dins l’arrel: <span class="math display">\[\sqrt[n]{5^n+3^n}=5\sqrt[n]{1+(3/5)^n}.\]</span> El factor dins l’arrel tendeix a <span class="math inline">\(1\)</span> i les seves arrels <span class="math inline">\(n\)</span>-èsimes també tendeixen a <span class="math inline">\(1\)</span>. El límit és <span class="math inline">\(5\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>i)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\ln(n+2)-\ln n}{\ln(n+1)-\ln n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-60-contents" aria-controls="callout-60" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-60" class="callout-60-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Escrivim el quocient com <span class="math display">\[\frac{\ln(1+2/n)}{\ln(1+1/n)}
+=2\frac{\ln(1+2/n)}{2/n}\frac{1/n}{\ln(1+1/n)}\longrightarrow2,\]</span> perquè, gràcies al límit exponencial <span class="math inline">\(\left(1+\frac cn\right)^n\to\mathrm e^c\)</span>, tenim <span class="math inline">\(n\ln(1+c/n)\to c\)</span> per a <span class="math inline">\(c=1,2\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>j)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac1{n^2}+\frac1{(n+1)^2}+\cdots+\frac1{(2n)^2}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-61-contents" aria-controls="callout-61" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-61" class="callout-61-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>La suma té <span class="math inline">\(n+1\)</span> termes no negatius, cadascun menor o igual que <span class="math inline">\(1/n^2\)</span>. Per tant, <span class="math display">\[0\leq\sum_{k=n}^{2n}\frac1{k^2}\leq\frac{n+1}{n^2}\longrightarrow0.\]</span> Pel criteri del sandvitx, el límit és <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>k)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{3+\cos(5n^2-2n+1)}{\sqrt n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-62-contents" aria-controls="callout-62" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-62" class="callout-62-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Com que <span class="math inline">\(2\leq3+\cos(5n^2-2n+1)\leq4\)</span>, <span class="math display">\[0\leq\frac{3+\cos(5n^2-2n+1)}{\sqrt n}\leq\frac4{\sqrt n}\longrightarrow0.\]</span> El límit és <span class="math inline">\(0\)</span> pel criteri del sandvitx.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-13" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-13">Exercici 13</h3>
+<p>Calculau els límits següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac34\cdot\frac{1+3^2+5^2+\cdots+(2n-1)^2}{n^3}\right)^{n^2}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-63-contents" aria-controls="callout-63" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-63" class="callout-63-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>A partir de la fórmula de la suma de quadrats obtenim <span class="math display">\[\sum_{k=1}^n(2k-1)^2=\frac{n(4n^2-1)}3.\]</span> Per tant, la base de la potència es simplifica a <span class="math display">\[\frac34\frac{n(4n^2-1)}{3n^3}=1-\frac1{4n^2}.\]</span> Usant el límit exponencial <span class="math inline">\((1+t_n)^{1/t_n}\to\mathrm e\)</span> amb <span class="math inline">\(t_n=-1/(4n^2)\)</span>, <span class="math display">\[\left(1-\frac1{4n^2}\right)^{n^2}\longrightarrow\mathrm e^{-1/4}. \]</span></p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac2n+\frac3{2n}+\frac4{3n}+\cdots+\frac{n+1}{n^2}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-64-contents" aria-controls="callout-64" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-64" class="callout-64-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El terme amb índex <span class="math inline">\(k\)</span> és <span class="math inline">\((k+1)/(kn)\)</span>. Així, <span class="math display">\[\sum_{k=1}^n\frac{k+1}{kn}=1+\frac1n\sum_{k=1}^n\frac1k.\]</span> Per Stolz, amb denominador <span class="math inline">\(n\)</span> estrictament creixent i divergent, <span class="math display">\[\lim_{n\to\infty}\frac{1+\frac12+\cdots+\frac1n}{n}
+=\lim_{n\to\infty}\frac{1/n}{1}=0.\]</span> El límit demanat és <span class="math inline">\(1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\ln1+\ln2+\cdots+\ln n}{n^2}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-65-contents" aria-controls="callout-65" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-65" class="callout-65-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El numerador és <span class="math inline">\(A_n=\ln(n!)\)</span> i el denominador <span class="math inline">\(B_n=n^2\)</span>, que compleix les hipòtesis de Stolz. Aleshores, <span class="math display">\[\frac{A_n-A_{n-1}}{B_n-B_{n-1}}=\frac{\ln n}{2n-1}\longrightarrow0.\]</span> Per Stolz, el límit és <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\ln((n+1)!)}{\ln((n+1)^n)}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-66-contents" aria-controls="callout-66" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-66" class="callout-66-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Escrivim el denominador com <span class="math inline">\(B_n=n\ln(n+1)\)</span>, que és positiu, estrictament creixent i divergent. Prenent <span class="math inline">\(A_n=\ln((n+1)!)\)</span>, el criteri de Stolz dona <span class="math display">\[\begin{aligned}
+\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+&amp;=\frac{\ln(n+1)}{n\ln(n+1)-(n-1)\ln n}\\
+&amp;=\frac{\ln(n+1)}{\ln(n+1)+(n-1)\ln(1+1/n)}\longrightarrow1,
+\end{aligned}\]</span> perquè el segon sumand del denominador tendeix a <span class="math inline">\(1\)</span>, mentre que <span class="math inline">\(\ln(n+1)\to+\infty\)</span>. El límit és <span class="math inline">\(1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>e)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{1+2^2+3^3+\cdots+n^n}{n^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-67-contents" aria-controls="callout-67" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-67" class="callout-67-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Posam <span class="math inline">\(A_n=\sum_{k=1}^n k^k\)</span> i <span class="math inline">\(B_n=n^n\)</span>, positiu, estrictament creixent i divergent. Per Stolz, <span class="math display">\[\frac{A_n-A_{n-1}}{B_n-B_{n-1}}
+=\frac{n^n}{n^n-(n-1)^{n-1}}
+=\frac1{1-\frac1n(1-1/n)^{n-1}}\longrightarrow1.\]</span> Així, el límit demanat és <span class="math inline">\(1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>f)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\left(\frac1{\sqrt n\sqrt{n^2+1}}+\frac1{\sqrt n\sqrt{n^2+2}}+\cdots+\frac1{\sqrt n\sqrt{n^2+n}}\right)\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-68-contents" aria-controls="callout-68" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-68" class="callout-68-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Hi ha <span class="math inline">\(n\)</span> termes, tots positius, i <span class="math inline">\(\sqrt{n^2+k}\geq n\)</span> per a <span class="math inline">\(k\geq1\)</span>. Per tant, <span class="math display">\[0\leq\sum_{k=1}^n\frac1{\sqrt n\sqrt{n^2+k}}\leq\frac{n}{n\sqrt n}=\frac1{\sqrt n}\longrightarrow0.\]</span> Pel criteri del sandvitx, el límit és <span class="math inline">\(0\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-14" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-14">Exercici 14</h3>
+<p>Calculau els límits següents en funció del paràmetre <span class="math inline">\(\alpha\in\mathbb R\)</span>:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{\alpha^n}{(n+2)(n+\alpha)5^n}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-69-contents" aria-controls="callout-69" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-69" class="callout-69-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(n\)</span> prou gran, <span class="math inline">\(n+\alpha&gt;0\)</span>. Escrivim <span class="math display">\[\frac{\alpha^n}{(n+2)(n+\alpha)5^n}
+=\frac{(\alpha/5)^n}{(n+2)(n+\alpha)}.\]</span> Si <span class="math inline">\(|\alpha|\leq5\)</span>, el numerador és fitat i el denominador tendeix a <span class="math inline">\(+\infty\)</span>, així que el límit és <span class="math inline">\(0\)</span>. Si <span class="math inline">\(\alpha&gt;5\)</span>, la potència de base major que <span class="math inline">\(1\)</span> domina el factor polinòmic i el límit és <span class="math inline">\(+\infty\)</span>. Si <span class="math inline">\(\alpha&lt;-5\)</span>, el valor absolut creix sense fita però els signes alternen i el límit no existeix.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\sqrt[n]{1+\alpha^n},\qquad\alpha&gt;0\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-70-contents" aria-controls="callout-70" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-70" class="callout-70-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Si <span class="math inline">\(0&lt;\alpha\leq1\)</span>, tenim <span class="math inline">\(1\leq1+\alpha^n\leq2\)</span>, i les arrels <span class="math inline">\(n\)</span>-èsimes tendeixen a <span class="math inline">\(1\)</span>. Si <span class="math inline">\(\alpha&gt;1\)</span>, <span class="math display">\[\sqrt[n]{1+\alpha^n}=\alpha\sqrt[n]{1+\alpha^{-n}}\longrightarrow\alpha.\]</span> Per tant, el límit és <span class="math inline">\(\max\{1,\alpha\}\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\frac{3^n}{\alpha^n+3^{n+1}}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-71-contents" aria-controls="callout-71" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-71" class="callout-71-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Dividim per <span class="math inline">\(3^n\)</span>: <span class="math display">\[\frac{3^n}{\alpha^n+3^{n+1}}=\frac1{(\alpha/3)^n+3}.\]</span> Si <span class="math inline">\(|\alpha|&lt;3\)</span>, el límit és <span class="math inline">\(1/3\)</span>. Si <span class="math inline">\(\alpha=3\)</span>, és <span class="math inline">\(1/4\)</span>. Si <span class="math inline">\(|\alpha|&gt;3\)</span>, el mòdul del denominador tendeix a infinit i el límit és <span class="math inline">\(0\)</span>. Finalment, si <span class="math inline">\(\alpha=-3\)</span>, els termes parells valen <span class="math inline">\(1/4\)</span> i els senars <span class="math inline">\(1/2\)</span>: el límit no existeix.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[\lim_{n\to\infty}\sqrt[n]{\alpha^n+\alpha^{-n}},\qquad\alpha&gt;0\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-72-contents" aria-controls="callout-72" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-72" class="callout-72-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Posam <span class="math inline">\(M=\max\{\alpha,\alpha^{-1}\}&gt;0\)</span>. Aleshores <span class="math display">\[M^n\leq\alpha^n+\alpha^{-n}\leq2M^n.\]</span> Prenent arrels <span class="math inline">\(n\)</span>-èsimes, <span class="math display">\[M\leq\sqrt[n]{\alpha^n+\alpha^{-n}}\leq\sqrt[n]2\,M.\]</span> El criteri del sandvitx dona <span class="math inline">\(\max\{\alpha,\alpha^{-1}\}\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-15" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-15">Exercici 15</h3>
+<p>Provau les propietats següents:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[1^2+2^2+\cdots+n^2=\frac{n(n+1)(2n+1)}6\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-73-contents" aria-controls="callout-73" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-73" class="callout-73-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Ho provam per inducció. Per a <span class="math inline">\(n=1\)</span>, els dos membres valen <span class="math inline">\(1\)</span>. Suposem que la igualtat és certa per a <span class="math inline">\(n\)</span>. Afegint <span class="math inline">\((n+1)^2\)</span> i aplicant la hipòtesi d’inducció, <span class="math display">\[\begin{aligned}
+\sum_{k=1}^{n+1}k^2
+&amp;=\frac{n(n+1)(2n+1)}6+(n+1)^2\\
+&amp;=\frac{(n+1)[n(2n+1)+6(n+1)]}{6}\\
+&amp;=\frac{(n+1)(n+2)(2n+3)}6.
+\end{aligned}\]</span> És precisament la fórmula per a <span class="math inline">\(n+1\)</span>. Per inducció és certa per a tot <span class="math inline">\(n\in\mathbb N\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p>La suma dels <span class="math inline">\(n\)</span> primers nombres naturals senars és <span class="math inline">\(n^2\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-74-contents" aria-controls="callout-74" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-74" class="callout-74-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(n=1\)</span>, tenim <span class="math inline">\(1=1^2\)</span>. Suposem que <span class="math inline">\(1+3+\cdots+(2n-1)=n^2\)</span>. Llavors <span class="math display">\[1+3+\cdots+(2n-1)+(2n+1)=n^2+2n+1=(n+1)^2.\]</span> Per inducció, la suma dels <span class="math inline">\(n\)</span> primers senars és <span class="math inline">\(n^2\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[2^n&lt;n!\quad(n\geq4),\qquad 2^n\leq(n+1)!\quad(n\in\mathbb N).\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-75-contents" aria-controls="callout-75" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-75" class="callout-75-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a la primera desigualtat, el cas inicial és <span class="math inline">\(n=4\)</span>: <span class="math inline">\(16&lt;24\)</span>. Si <span class="math inline">\(2^n&lt;n!\)</span> per a un <span class="math inline">\(n\geq4\)</span>, aleshores <span class="math display">\[2^{n+1}=2\cdot2^n&lt;2\cdot n!&lt;(n+1)\,n!=(n+1)!,\]</span> perquè <span class="math inline">\(n+1&gt;2\)</span>. Per inducció queda provada.</p>
+<p>Per a la segona, <span class="math inline">\(2^1=2=2!\)</span>. Si <span class="math inline">\(2^n\leq(n+1)!\)</span>, multiplicant per <span class="math inline">\(2\)</span> obtenim <span class="math display">\[2^{n+1}\leq2(n+1)!\leq(n+2)(n+1)!=(n+2)!.\]</span> La desigualtat també és certa per inducció.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[3^{2n+1}+2^{n+2}\text{ és múltiple de }7\quad(n\geq0).\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-76-contents" aria-controls="callout-76" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-76" class="callout-76-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(n=0\)</span>, el nombre és <span class="math inline">\(3+4=7\)</span>. Suposem que <span class="math inline">\(3^{2n+1}+2^{n+2}\)</span> és múltiple de <span class="math inline">\(7\)</span>. L’expressió per a <span class="math inline">\(n+1\)</span> es pot escriure <span class="math display">\[\begin{aligned}
+3^{2n+3}+2^{n+3}
+&amp;=9\cdot3^{2n+1}+2\cdot2^{n+2}\\
+&amp;=2(3^{2n+1}+2^{n+2})+7\cdot3^{2n+1}.
+\end{aligned}\]</span> Els dos sumands són múltiples de <span class="math inline">\(7\)</span>. La propietat queda provada per inducció.</p>
+</div>
+</div>
+</div>
+<p><strong>e)</strong></p>
+<p><span class="math inline">\(3\)</span> no divideix <span class="math inline">\(n^3-n+1\)</span> per a cap <span class="math inline">\(n\in\mathbb N\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-77-contents" aria-controls="callout-77" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-77" class="callout-77-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Podem escriure <span class="math display">\[n^3-n+1=(n-1)n(n+1)+1.\]</span> El producte de tres enters consecutius és múltiple de <span class="math inline">\(3\)</span>, perquè un d’ells ho és. En conseqüència, <span class="math inline">\(n^3-n+1\)</span> deixa residu <span class="math inline">\(1\)</span> en dividir per <span class="math inline">\(3\)</span> i no pot ser divisible per <span class="math inline">\(3\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>f)</strong></p>
+<p><span class="math display">\[1+\frac12+\frac13+\frac14+\cdots+\frac1{2^n}\geq1+\frac n2\quad(n\in\mathbb N).\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-78-contents" aria-controls="callout-78" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-78" class="callout-78-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Agrupam els termes en blocs: <span class="math display">\[1+\left(\frac12\right)+\left(\frac13+\frac14\right)+\cdots+
+\left(\frac1{2^{n-1}+1}+\cdots+\frac1{2^n}\right).\]</span> El bloc d’índex <span class="math inline">\(j\)</span> conté <span class="math inline">\(2^{j-1}\)</span> termes, cadascun almenys <span class="math inline">\(1/2^j\)</span>, i per això la seva suma és almenys <span class="math inline">\(1/2\)</span>. Hi ha <span class="math inline">\(n\)</span> blocs després del primer terme <span class="math inline">\(1\)</span>, de manera que tota la suma és almenys <span class="math inline">\(1+n/2\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>g)</strong></p>
+<p><span class="math inline">\(n^5-n\)</span> és múltiple de <span class="math inline">\(5\)</span> per a qualsevol <span class="math inline">\(n\in\mathbb Z^+\)</span>.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-79-contents" aria-controls="callout-79" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-79" class="callout-79-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Per a <span class="math inline">\(n=1\)</span>, <span class="math inline">\(1^5-1=0\)</span>. Suposem que <span class="math inline">\(n^5-n\)</span> és múltiple de <span class="math inline">\(5\)</span>. Pel binomi de Newton, <span class="math display">\[\begin{aligned}
+(n+1)^5-(n+1)
+&amp;=(n^5-n)+5n^4+10n^3+10n^2+5n.
+\end{aligned}\]</span> El primer sumand és múltiple de <span class="math inline">\(5\)</span> per la hipòtesi d’inducció, i tots els altres també ho són. Queda provat per inducció.</p>
+</div>
+</div>
+</div>
+<p><strong>h)</strong></p>
+<p><span class="math display">\[4^n&gt;n^2\qquad(n\in\mathbb N).\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-80-contents" aria-controls="callout-80" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-80" class="callout-80-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>El cas <span class="math inline">\(n=1\)</span> és <span class="math inline">\(4&gt;1\)</span>. Suposem que <span class="math inline">\(4^n&gt;n^2\)</span>. Com que <span class="math inline">\(4n^2\geq(n+1)^2\)</span> per a <span class="math inline">\(n\geq1\)</span>, tenim <span class="math display">\[4^{n+1}=4\cdot4^n&gt;4n^2\geq(n+1)^2.\]</span> Així, per inducció, la desigualtat és certa per a tot <span class="math inline">\(n\geq1\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-16" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-16">Exercici 16</h3>
+<p>Una pilota es deixa caure des d’una alçada de <span class="math inline">\(6\)</span> metres i comença a botar. L’alçada de cada salt és tres quarts de l’alçada del salt anterior.</p>
+<p><strong>a)</strong></p>
+<p>Trobau una expressió que doni l’alçada del salt <span class="math inline">\(n\)</span>-èsim.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-81-contents" aria-controls="callout-81" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-81" class="callout-81-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Si comptam el primer bot després de la caiguda com a <span class="math inline">\(n=1\)</span>, les alçades formen una progressió geomètrica de raó <span class="math inline">\(3/4\)</span>: <span class="math display">\[h_n=6\left(\frac34\right)^n,\qquad n\geq1.\]</span></p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p>Determinau la distància vertical total recorreguda per la pilota.</p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-82-contents" aria-controls="callout-82" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-82" class="callout-82-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>La pilota recorre inicialment <span class="math inline">\(6\)</span> metres cap avall. A cada bot puja una distància <span class="math inline">\(h_n\)</span> i després torna a baixar la mateixa distància. Per tant, <span class="math display">\[\begin{aligned}
+D&amp;=6+2\sum_{n=1}^{\infty}h_n
+=6+12\sum_{n=1}^{\infty}\left(\frac34\right)^n\\
+&amp;=6+12\frac{3/4}{1-3/4}=42\ \text{metres}.
+\end{aligned}\]</span> Hem emprat la suma d’una progressió geomètrica convergent.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-17" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-17">Exercici 17</h3>
+<p>Provau que les successions recurrents següents són convergents i calculau-ne els límits:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\begin{cases}a_1=0,\\a_n=1+\frac{a_{n-1}}2,&amp;n\geq2.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-83-contents" aria-controls="callout-83" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-83" class="callout-83-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Els primers termes són <span class="math inline">\(a_1=0\)</span>, <span class="math inline">\(a_2=1\)</span> i <span class="math inline">\(a_3=3/2\)</span>, de manera que sembla que la successió és creixent. Si fos convergent amb límit <span class="math inline">\(L\)</span>, de la recurrència obtendríem <span class="math display">\[L=1+\frac L2\quad\Longrightarrow\quad L=2.\]</span></p>
+<p>Provam per inducció que <span class="math inline">\(0\leq a_n\leq2\)</span> per a tot <span class="math inline">\(n\in\mathbb N\)</span>. Per a <span class="math inline">\(n=1\)</span>, tenim <span class="math inline">\(0\leq a_1=0\leq2\)</span>. Suposem que <span class="math inline">\(0\leq a_n\leq2\)</span>. Aleshores, <span class="math display">\[1\leq a_{n+1}=1+\frac{a_n}{2}\leq2,\]</span> i queda provada la fita per inducció.</p>
+<p>Provam també per inducció que <span class="math inline">\(a_n\leq a_{n+1}\)</span>. El cas inicial és <span class="math inline">\(a_1=0\leq1=a_2\)</span>. Si suposam <span class="math inline">\(a_n\leq a_{n+1}\)</span>, llavors <span class="math display">\[a_{n+1}=1+\frac{a_n}{2}\leq1+\frac{a_{n+1}}2=a_{n+2}.\]</span></p>
+<p>Per tant, la successió és creixent i està fitada superiorment. En conseqüència, és convergent i el seu límit és <span class="math inline">\(L=2\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\begin{cases}a_1=1,\\a_{n+1}=\sqrt{1+2a_n}-1,&amp;n\geq1.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-84-contents" aria-controls="callout-84" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-84" class="callout-84-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Tenim <span class="math inline">\(a_1=1\)</span> i <span class="math inline">\(a_2=\sqrt3-1&lt;1\)</span>, per la qual cosa sembla que la successió és decreixent. Si convergeix a un límit <span class="math inline">\(L\geq0\)</span>, la recurrència dona <span class="math display">\[L=\sqrt{1+2L}-1\quad\Longrightarrow\quad(L+1)^2=1+2L\quad\Longrightarrow\quad L=0.\]</span></p>
+<p>Primer provam per inducció que <span class="math inline">\(a_n\geq0\)</span> per a tot <span class="math inline">\(n\)</span>. És cert per a <span class="math inline">\(n=1\)</span>. Si <span class="math inline">\(a_n\geq0\)</span>, aleshores <span class="math inline">\(1+2a_n\geq1\)</span> i, per tant, <span class="math display">\[a_{n+1}=\sqrt{1+2a_n}-1\geq0.\]</span></p>
+<p>Per comprovar la monotonia, provam per inducció que <span class="math inline">\(a_n\geq a_{n+1}\)</span>. El cas inicial és <span class="math inline">\(1&gt;\sqrt3-1\)</span>. Suposem que <span class="math inline">\(a_n\geq a_{n+1}\)</span>. D’aquí deduïm <span class="math display">\[1+2a_n\geq1+2a_{n+1}\quad\Longrightarrow\quad
+\sqrt{1+2a_n}-1\geq\sqrt{1+2a_{n+1}}-1,\]</span> que és precisament <span class="math inline">\(a_{n+1}\geq a_{n+2}\)</span>.</p>
+<p>Així, la successió és decreixent i està fitada inferiorment per <span class="math inline">\(0\)</span>. Per tant, convergeix i el límit és <span class="math inline">\(L=0\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>c)</strong></p>
+<p><span class="math display">\[\begin{cases}a_1=\frac12,\\a_{n+1}=\frac{6+a_n^3}{7},&amp;n\geq1.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-85-contents" aria-controls="callout-85" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-85" class="callout-85-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Calculam <span class="math inline">\(a_1=1/2\)</span> i <span class="math inline">\(a_2=7/8\)</span>, cosa que suggereix que la successió és creixent. Si convergeix a <span class="math inline">\(L\)</span>, necessàriament <span class="math display">\[L=\frac{6+L^3}{7}\quad\Longleftrightarrow\quad
+(L-1)(L-2)(L+3)=0.\]</span> Els possibles límits són, per tant, <span class="math inline">\(1\)</span>, <span class="math inline">\(2\)</span> i <span class="math inline">\(-3\)</span>.</p>
+<p>Provam per inducció que <span class="math inline">\(0\leq a_n\leq1\)</span>. Per a <span class="math inline">\(n=1\)</span> és cert. Si <span class="math inline">\(0\leq a_n\leq1\)</span>, tenim <span class="math inline">\(0\leq a_n^3\leq1\)</span> i, així, <span class="math display">\[0\leq\frac67\leq a_{n+1}=\frac{6+a_n^3}{7}\leq1.\]</span></p>
+<p>Ara provam per inducció que <span class="math inline">\(a_n\leq a_{n+1}\)</span>. Per a <span class="math inline">\(n=1\)</span>, <span class="math inline">\(1/2\leq7/8\)</span>. Si <span class="math inline">\(a_n\leq a_{n+1}\)</span>, com que ambdós termes són no negatius, <span class="math display">\[a_n^3\leq a_{n+1}^3\quad\Longrightarrow\quad
+\frac{6+a_n^3}{7}\leq\frac{6+a_{n+1}^3}{7}\quad\Longrightarrow\quad
+a_{n+1}\leq a_{n+2}.\]</span></p>
+<p>La successió és creixent i està fitada superiorment per <span class="math inline">\(1\)</span>, de manera que convergeix. Com que el límit pertany a <span class="math inline">\([0,1]\)</span>, l’única possibilitat és <span class="math inline">\(L=1\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>d)</strong></p>
+<p><span class="math display">\[\begin{cases}a_1=\frac34,\\a_{n+1}=\frac{1+2a_n^2}{3},&amp;n\geq1.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-86-contents" aria-controls="callout-86" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-86" class="callout-86-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Els dos primers termes són <span class="math inline">\(a_1=3/4\)</span> i <span class="math inline">\(a_2=17/24&lt;3/4\)</span>, de manera que sembla que la successió és decreixent. Si convergeix a <span class="math inline">\(L\)</span>, la recurrència exigeix <span class="math display">\[3L=1+2L^2\quad\Longleftrightarrow\quad(2L-1)(L-1)=0,\]</span> amb els possibles límits <span class="math inline">\(L=1/2\)</span> i <span class="math inline">\(L=1\)</span>.</p>
+<p>Provam per inducció que <span class="math inline">\(1/2\leq a_n\leq3/4\)</span> per a tot <span class="math inline">\(n\)</span>. El cas inicial és immediat. Si <span class="math inline">\(1/2\leq a_n\leq3/4\)</span>, aleshores <span class="math display">\[\frac14\leq a_n^2\leq\frac9{16}\quad\Longrightarrow\quad
+\frac12\leq a_{n+1}=\frac{1+2a_n^2}{3}\leq\frac{17}{24}&lt;\frac34.\]</span></p>
+<p>Provam ara per inducció que <span class="math inline">\(a_n\geq a_{n+1}\)</span>. La desigualtat és certa per a <span class="math inline">\(n=1\)</span>. Si <span class="math inline">\(a_n\geq a_{n+1}\)</span>, com que tots dos termes són positius, tenim <span class="math display">\[a_n^2\geq a_{n+1}^2\quad\Longrightarrow\quad
+\frac{1+2a_n^2}{3}\geq\frac{1+2a_{n+1}^2}{3}\quad\Longrightarrow\quad
+a_{n+1}\geq a_{n+2}.\]</span></p>
+<p>Per tant, la successió és decreixent i està fitada inferiorment per <span class="math inline">\(1/2\)</span>, i convergeix. Com que el límit és a <span class="math inline">\([1/2,3/4]\)</span>, resulta <span class="math inline">\(L=1/2\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-18" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-18">Exercici 18</h3>
+<p>Provau que les successions recurrents següents són convergents i calculau-ne els límits:</p>
+<p><strong>a)</strong></p>
+<p><span class="math display">\[\begin{cases}a_1=3,\\a_{n+1}=\frac{3+3a_n}{3+a_n},&amp;n\geq1.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-87-contents" aria-controls="callout-87" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-87" class="callout-87-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Calculam <span class="math inline">\(a_1=3\)</span> i <span class="math inline">\(a_2=2\)</span>, de manera que sembla que la successió és decreixent. Si convergeix a <span class="math inline">\(L\)</span>, tendrem <span class="math display">\[L=\frac{3+3L}{3+L}\quad\Longrightarrow\quad L^2=3.\]</span> Com que els termes són positius, el possible límit és <span class="math inline">\(L=\sqrt3\)</span>.</p>
+<p>Provam per inducció que <span class="math inline">\(a_n\geq\sqrt3\)</span>. El cas inicial és cert, ja que <span class="math inline">\(3\geq\sqrt3\)</span>. Suposem que <span class="math inline">\(a_n\geq\sqrt3\)</span>. Com que <span class="math inline">\(3+a_n&gt;0\)</span>, podem escriure <span class="math display">\[\begin{aligned}
+a_{n+1}-\sqrt3
+&amp;=\frac{3+3a_n}{3+a_n}-\sqrt3\\
+&amp;=\frac{(3-\sqrt3)(a_n-\sqrt3)}{3+a_n}\geq0.
+\end{aligned}\]</span> Així, la fita inferior queda provada.</p>
+<p>Per provar la monotonia, començam amb <span class="math inline">\(a_1=3\geq2=a_2\)</span>. Suposem que <span class="math inline">\(a_n\geq a_{n+1}\)</span>. Restant les dues expressions de la recurrència, s’obté <span class="math display">\[\begin{aligned}
+a_{n+1}-a_{n+2}
+&amp;=\frac{3+3a_n}{3+a_n}-\frac{3+3a_{n+1}}{3+a_{n+1}}\\
+&amp;=\frac{6(a_n-a_{n+1})}{(3+a_n)(3+a_{n+1})}\geq0.
+\end{aligned}\]</span> Per tant, per inducció, <span class="math inline">\(a_n\geq a_{n+1}\)</span> per a tot <span class="math inline">\(n\)</span>.</p>
+<p>La successió és decreixent i està fitada inferiorment per <span class="math inline">\(\sqrt3\)</span>, de manera que convergeix i el seu límit és <span class="math inline">\(L=\sqrt3\)</span>.</p>
+</div>
+</div>
+</div>
+<p><strong>b)</strong></p>
+<p><span class="math display">\[\begin{cases}a_1=7,\\a_{n+1}=\sqrt{\frac{a_n^2+2}{a_n+2}},&amp;n\geq1.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-88-contents" aria-controls="callout-88" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-88" class="callout-88-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Tenim <span class="math inline">\(a_1=7\)</span> i <span class="math inline">\(a_2=\sqrt{17/3}&lt;7\)</span>, així que sembla que la successió és decreixent. Si és convergent amb límit <span class="math inline">\(L\)</span>, i tenint en compte que els termes són positius, obtenim <span class="math display">\[L^2=\frac{L^2+2}{L+2}\quad\Longleftrightarrow\quad
+(L-1)(L^2+2L+2)=0.\]</span> El segon factor és sempre positiu; per tant, l’únic possible límit real és <span class="math inline">\(L=1\)</span>.</p>
+<p>Provam per inducció que <span class="math inline">\(a_n\geq1\)</span>. Per a <span class="math inline">\(n=1\)</span> és immediat. Si <span class="math inline">\(a_n\geq1\)</span>, aleshores <span class="math display">\[\begin{aligned}
+a_{n+1}^2-1
+&amp;=\frac{a_n^2+2}{a_n+2}-1
+=\frac{a_n(a_n-1)}{a_n+2}\geq0.
+\end{aligned}\]</span> Com que <span class="math inline">\(a_{n+1}\)</span> és positiu, també tenim <span class="math inline">\(a_{n+1}\geq1\)</span>.</p>
+<p>Provam ara que <span class="math inline">\(a_n\geq a_{n+1}\)</span> per inducció. Ja hem comprovat que <span class="math inline">\(a_1\geq a_2\)</span>. Suposem <span class="math inline">\(a_n\geq a_{n+1}\)</span>. Per la recurrència, <span class="math display">\[\begin{aligned}
+a_{n+1}^2-a_{n+2}^2
+&amp;=\frac{a_n^2+2}{a_n+2}-\frac{a_{n+1}^2+2}{a_{n+1}+2}\\
+&amp;=\frac{(a_n-a_{n+1})(a_na_{n+1}+2a_n+2a_{n+1}-2)}{(a_n+2)(a_{n+1}+2)}\geq0.
+\end{aligned}\]</span> La darrera desigualtat és certa perquè <span class="math inline">\(a_n\geq a_{n+1}\geq1\)</span>. Com que <span class="math inline">\(a_{n+1}\)</span> i <span class="math inline">\(a_{n+2}\)</span> són positius, deduïm que <span class="math inline">\(a_{n+1}\geq a_{n+2}\)</span>, i la inducció queda completada.</p>
+<p>Així, la successió és decreixent i està fitada inferiorment per <span class="math inline">\(1\)</span>. Per tant, convergeix i el seu límit és <span class="math inline">\(L=1\)</span>.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="exercici-19" class="level3">
+<h3 class="anchored" data-anchor-id="exercici-19">Exercici 19</h3>
+<p>Provau que la successió recurrent següent no és convergent:</p>
+<p><span class="math display">\[\begin{cases}a_1=3,\\a_{n+1}=\frac12\left(a_n-\frac1{a_n}\right),&amp;n\geq1.\end{cases}\]</span></p>
+<div class="callout callout-style-default callout-note callout-titled" title="Solució">
+<div class="callout-header d-flex align-content-center" data-bs-toggle="collapse" data-bs-target=".callout-89-contents" aria-controls="callout-89" aria-expanded="false" aria-label="Toggle callout">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Solució
+</div>
+<div class="callout-btn-toggle d-inline-block border-0 py-1 ps-1 pe-0 float-end"><i class="callout-toggle"></i></div>
+</div>
+<div id="callout-89" class="callout-89-contents callout-collapse collapse">
+<div class="callout-body-container callout-body">
+<p>Calculam els primers termes: <span class="math display">\[a_1=3,\qquad a_2=\frac43,\qquad a_3=\frac7{24}.\]</span></p>
+<p>Abans de continuar, comprovam per inducció que la recurrència està definida per a tot <span class="math inline">\(n\)</span>. A partir de <span class="math inline">\(n=3\)</span>, provam que podem escriure <span class="math inline">\(a_n=p/q\)</span>, amb <span class="math inline">\(p\)</span> senar i <span class="math inline">\(q\)</span> parell no nul. És cert per a <span class="math inline">\(a_3=7/24\)</span>. Si <span class="math inline">\(a_n=p/q\)</span> amb aquestes propietats, llavors <span class="math display">\[a_{n+1}=\frac12\left(\frac pq-\frac qp\right)=\frac{p^2-q^2}{2pq}.\]</span> El numerador és senar i, per tant, no és zero; el denominador és parell i no és zero. Així, la propietat es manté per inducció i cap terme de la successió no s’anul·la.</p>
+<p>Suposem ara, per arribar a una contradicció, que la successió convergeix a un nombre real <span class="math inline">\(L\)</span>. Multiplicant la recurrència per <span class="math inline">\(2a_n\)</span>, obtenim <span class="math display">\[2a_na_{n+1}=a_n^2-1.\]</span> Com que, si <span class="math inline">\(a_n\to L\)</span>, també <span class="math inline">\(a_{n+1}\to L\)</span>, podem passar al límit en aquesta igualtat i obtenir <span class="math display">\[2L^2=L^2-1\quad\Longrightarrow\quad L^2=-1.\]</span> Això no té solució per a <span class="math inline">\(L\in\mathbb R\)</span>. En conseqüència, la successió no és convergent.</p>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Copied!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Copied!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    // For code content inside modals, clipBoardJS needs to be initialized with a container option
+    // TODO: Check when it could be a function (https://github.com/zenorocha/clipboard.js/issues/860)
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      // TODO in 1.5, we should make sure this works without a callout special case
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+      <a href="./index.html" class="pagination-link" aria-label="22394 - Matemàtiques II - Càlcul. Llibre de solucions">
+        <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">22394 - Matemàtiques II - Càlcul. Llibre de solucions</span>
+      </a>          
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./tema2.html" class="pagination-link" aria-label="Tema 2. Càlcul diferencial en una variable">
+        <span class="nav-page-text">Tema 2. Càlcul diferencial en una variable</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
