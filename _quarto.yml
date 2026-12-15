@@ -12,6 +12,7 @@ website:
       - index.qmd
       - section: "Fulls d'exercicis"
         contents:
+          - tema1.qmd
           - tema2.qmd
           - tema3.qmd
           - tema4.qmd
